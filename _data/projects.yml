@@ -12,28 +12,6 @@
 #   Card text: kicker (small label above the title), tags (list).
 # Home page: set featured: true, plus short (a shorter name) and summary (one line).
 
-- name: Zero-knowledge smart contracts for healthcare SLAs (Shaker Genopole)
-  featured: true
-  short: Shaker Genopole Challenge (winner)
-  summary: Zero-knowledge smart contracts for traceable health records on Sui.
-  category: hackathon
-  year: 2026
-  kicker: Challenge winner
-  image: https://shaker-genopole.github.io/deployment/logo.svg
-  brand: Shaker Genopole
-  tags: [Zero-knowledge proofs, Smart contracts, Sui, Health records]
-  authors: H.-T. Le, H.-H. Vuong; supervised by A. Imeri and N. Agoulmine
-  website: https://shaker-genopole.github.io/deployment/
-  details: https://genopole.agorize.com/web/en/challenges/618/teams/2643/participation
-  slides: https://docs.google.com/presentation/d/17n0wptI4n4wjyPATJ44HPGJ8dE6MdHPh/edit?usp=sharing
-  description: >-
-    Winning project of the <a href="https://genopole.agorize.com/web/en/challenges/618/teams/2643/participation" target="_blank" rel="noopener">Shaker Genopole Challenge</a>,
-    the 6-month programme of <a href="https://www.genopole.fr/" target="_blank" rel="noopener">Genopole</a>, developed from the D4Gen Hackathon project at
-    <a href="https://www.ibisc.univ-evry.fr/" target="_blank" rel="noopener">IBISC</a>. A working,
-    secure prototype for traceable transmission of electronic health records on
-    the <a href="https://sui.io/" target="_blank" rel="noopener">Sui</a> blockchain, with contextual access control and privacy protection
-    through zero-knowledge contracts (ZKContract).
-
 - name: "HOPPERS: LLM-based intent orchestration for medical IoT (D4Gen Hackathon 2026)"
   category: hackathon
   year: 2026
@@ -42,7 +20,7 @@
   image_style: cover
   image_position: 20% 78%
   tags: [LLM agents, MCP, Medical IoT, SDN]
-  authors: H.-T. Le; supervised by A. Imeri, N. Agoulmine and M. Hamidi
+  authors: H.-T. Le, under the supervision of A. Imeri, N. Agoulmine and M. Hamidi
   website: https://llm-intent-orchestration.vercel.app
   repo: https://github.com/D4GenHackathon/llm-intent-orchestration
   slides: https://docs.google.com/presentation/d/17n0wptI4n4wjyPATJ44HPGJ8dE6MdHPh/edit?usp=sharing
@@ -87,10 +65,32 @@
     commitments, nullifiers and a threshold proof. Survivors decide whether to come forward.
     Part of the <a href="https://github.com/TTGenProject" target="_blank" rel="noopener">TTGenProject</a> organisation.
 
+- name: Zero-knowledge smart contracts for healthcare SLAs (Shaker Genopole)
+  featured: true
+  short: Shaker Genopole Challenge (winner)
+  summary: Zero-knowledge smart contracts for traceable health records on Sui.
+  category: hackathon
+  year: 2026
+  kicker: Challenge winner
+  image: https://shaker-genopole.github.io/deployment/logo.svg
+  brand: Shaker Genopole
+  tags: [Zero-knowledge proofs, Smart contracts, Sui, Health records]
+  authors: H.-T. Le and H.-H. Vuong, under the supervision of A. Imeri and N. Agoulmine
+  website: https://shaker-genopole.github.io/deployment/
+  details: https://genopole.agorize.com/web/en/challenges/618/teams/2643/participation
+  slides: https://docs.google.com/presentation/d/17n0wptI4n4wjyPATJ44HPGJ8dE6MdHPh/edit?usp=sharing
+  description: >-
+    Winning project of the <a href="https://genopole.agorize.com/web/en/challenges/618/teams/2643/participation" target="_blank" rel="noopener">Shaker Genopole Challenge</a>,
+    the 6-month programme of <a href="https://www.genopole.fr/" target="_blank" rel="noopener">Genopole</a>, developed from the D4Gen Hackathon project at
+    <a href="https://www.ibisc.univ-evry.fr/" target="_blank" rel="noopener">IBISC</a>. A working,
+    secure prototype for traceable transmission of electronic health records on
+    the <a href="https://sui.io/" target="_blank" rel="noopener">Sui</a> blockchain, with contextual access control and privacy protection
+    through zero-knowledge contracts (ZKContract).
+
 - name: "LLMThings: Platform for Language Agents-Based Orchestration of IoT Systems"
   featured: true
   short: LLMThings
-  summary: Language agents orchestrating IoT systems; Best Presentation Award at JDSE 2026.
+  summary: Language agents orchestrating IoT systems, which received the Best Presentation Award at JDSE 2026.
   category: research
   year: 2026
   kicker: Research prototype
@@ -131,7 +131,7 @@
 - name: President, HUST Finance and Technology Club (BK Fintech)
   featured: true
   short: BK Fintech club, HUST
-  summary: President; more than 10 workshops on blockchain and crypto-finance.
+  summary: President, organising more than 10 workshops on blockchain and crypto-finance.
   category: event
   role: President
   kicker: Student club
@@ -209,7 +209,7 @@
   image_style: cover
   image_position: center 65%
   tags: [Francophonie, Career events, Public speaking]
-  role: Head of the extracurricular activities committee; speaker and student representative
+  role: Head of the extracurricular activities committee, speaker and student representative
   facebook: https://www.facebook.com/clbphapbachkhoa/
   links:
     - label: Language workshop
@@ -245,5 +245,5 @@
     Student ambassador for "Thành phố sáng tạo thông minh" (StartupCity) 2024, the startup challenge
     organised by the Hanoi Youth Union with <a href="https://hust.edu.vn/" target="_blank" rel="noopener">HUST</a> for students of universities,
     academies and colleges across Hanoi. Teams proposed practical, innovative ideas to improve everyday life
-    and pitched for funding to build them; applications ran from 4 April to 4 May 2024, and 56 projects
+    and pitched for funding to build them. Applications ran from 4 April to 4 May 2024, and 56 projects
     from 16 universities and academies competed, up to the final at HUST on 6 June 2024.
