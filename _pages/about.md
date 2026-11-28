@@ -12,6 +12,7 @@ permalink: /about/
 <div>
 <h2 class="pi-name">{{ site.name }}</h2>
 <p style="font-style: italic; color: var(--text-secondary);">{{ site.title }}, {{ site.institution }}</p>
+{% assign pi = site.data.pi[0] %}{% if pi.team %}<p class="profile-team"><a href="{{ pi.team_url }}" target="_blank" rel="noopener">{{ pi.team }}</a>{% if pi.school_page %} · <a href="{{ pi.school_page }}" target="_blank" rel="noopener">ECE PhD students</a>{% endif %}</p>{% endif %}
 <div class="pi-links">
 {% if site.email %}<a href="mailto:{{ site.email }}" class="icon-link brand-email" title="Email" aria-label="Email">{% include icon.html name="envelope" %}</a>{% endif %}
 {% if site.links.cv and site.links.cv != "" %}<a href="{{ site.links.cv | prepend: '/' | relative_url }}" class="icon-link brand-cv" title="CV" aria-label="CV">{% include icon.html name="cv" %}</a>{% endif %}

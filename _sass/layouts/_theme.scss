@@ -709,3 +709,14 @@ ol.bibliography {
   aspect-ratio: 16 / 7;
   max-height: 15rem;
 }
+
+// Research team line under the name (home profile card, About page)
+.profile-team {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  margin: var(--space-1) 0 0;
+  max-width: none;
+  color: var(--text-muted);
+
+  a { color: var(--accent); }
+}
