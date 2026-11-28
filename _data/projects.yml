@@ -136,8 +136,9 @@
   role: President
   kicker: Student club
   brand: BK Fintech
-  image: https://hust.edu.vn/uploads/sys/news/2023_09/image-20230928222207-1.jpeg
+  image: images/projects/bk-fintech-club.jpg
   image_style: cover
+  image_position: center 55%
   tags: [Blockchain, Crypto-finance, Leadership]
   website: https://fintech.hust.edu.vn/get-involved/club
   description: >-
@@ -149,24 +150,33 @@
     - label: VTV2 feature
       url: https://www.facebook.com/lynnlihh0305/videos/1026734511827061/
       icon: play
+    - label: Club launch
+      url: https://www.facebook.com/FinTechHUST/posts/pfbid0cT6xaY2ebkUe1RQqDq4RvH5KShmzTSYp31nsDqMSUdJYpvRJXo6KJtmhVMU6UmFQl
 
-- name: NestQuant 2023 programming competition
+- name: NestQuant Tournament 2023
   category: event
   year: 2023
-  kicker: Competition
+  kicker: Data science competition
   brand: NestQuant 2023
   image: images/projects/nestquant-2023.jpg
   image_style: cover
   image_position: center 62%
-  tags: [Programming, Francophonie]
-  role: Organiser, with the Agence universitaire de la Francophonie
-  event: https://hust.edu.vn/vi/news/khoa-hoc-cong-nghe-dmst/bach-khoa-ha-noi-khuyen-khich-sinh-vien-su-dung-cong-nghe-moi-654914.html
+  tags: [Data science, Financial forecasting, Machine learning]
+  role: Organiser, BK Fintech
   links:
-    - label: BK Fintech post
+    - label: Launch
+      url: https://www.facebook.com/FinTechHUST/posts/pfbid0cT6xaY2ebkUe1RQqDq4RvH5KShmzTSYp31nsDqMSUdJYpvRJXo6KJtmhVMU6UmFQl
+    - label: Call for teams
+      url: https://www.facebook.com/huyentrangle.hazel/posts/pfbid0GFiUcijzuavaQFE5MmvHVpr4owSJk2zPKwg2Cs6bsnXESAfNY4ZDwGdHvJtBbMDJl
+    - label: Results
       url: https://www.facebook.com/FinTechHUST/posts/pfbid029HXbPRZwab58h4J9eFTgLtbFkRz2AeeRDqbCpQFVY1dv8oDcYEXCApaYbEV5vPvgl
   description: >-
-    Programming competition co-organised with the <a href="https://www.auf.org/" target="_blank" rel="noopener">AUF</a>
-    at <a href="https://hust.edu.vn/" target="_blank" rel="noopener">HUST</a>.
+    The first data analysis and financial market forecasting tournament in Vietnam, organised by
+    <a href="https://fintech.hust.edu.vn/" target="_blank" rel="noopener">BK Fintech</a> and the HUST Center for Technology and Digital Economy
+    with <a href="https://orai.io/" target="_blank" rel="noopener">Oraichain Labs</a>, sponsored by AWS and MB. Teams of students and data
+    engineers built machine learning and deep learning models on market data from the organisers, over three
+    online rounds: public test (26 June–1 July), private test (7–15 July) and market test (16–22 July), which
+    18 teams reached. The awards ceremony took place on 31 July 2023.
 
 - name: "Chat'Innov AUF 2023: hackathon for French-speaking students"
   category: event
@@ -178,15 +188,18 @@
   image_position: center 55%
   tags: [ChatGPT, Francophonie]
   role: Organiser, with the Agence universitaire de la Francophonie
+  event: https://hust.edu.vn/vi/news/khoa-hoc-cong-nghe-dmst/bach-khoa-ha-noi-khuyen-khich-sinh-vien-su-dung-cong-nghe-moi-654914.html
   news: https://hust.edu.vn/vi/news/tin-tuc-su-kien/sinh-vien-dai-hoc-bach-khoa-ha-noi-thang-ap-dao-cuoc-thi-chat-innov-2023-654946.html
   links:
-    - label: BK Fintech post
-      url: https://www.facebook.com/FinTechHUST/posts/pfbid03792axPuoeNizf21qwLe1Bpubj4L7XMmrPJe1ySfbgXmvrCCSCgSiHjvCsgCa5AFml
-    - label: HUST post
+    - label: Launch
       url: https://www.facebook.com/dhbkhanoi/posts/pfbid0EEeFghJhXuvGmDpjZ76dJQFt2pnWyAamuiftiGMZXp2TMpurzz2RdvJCrTFmkmJEl
+    - label: Results
+      url: https://www.facebook.com/FinTechHUST/posts/pfbid03792axPuoeNizf21qwLe1Bpubj4L7XMmrPJe1ySfbgXmvrCCSCgSiHjvCsgCa5AFml
   description: >-
-    The first hackathon on ChatGPT for French-speaking students in Vietnam. Together with
-    NestQuant 2023, the competitions brought together more than 150 participants.
+    The first hackathon on ChatGPT for French-speaking students in Vietnam, co-organised with the
+    <a href="https://www.auf.org/" target="_blank" rel="noopener">AUF</a> at <a href="https://hust.edu.vn/" target="_blank" rel="noopener">HUST</a>
+    on the theme "Créez votre assistant tout-savoir". Launched on 9 November 2023, with the awards on
+    18 December 2023. Together with NestQuant 2023, the competitions brought together more than 150 participants.
 
 - name: HUST Francophone Club
   category: event
@@ -210,16 +223,24 @@
     club of Hanoi University of Civil Engineering. Invited as a speaker at the club's 10th anniversary
     (October 2025) to share my four-year journey learning French, from first-year beginner to level B2.
 
-- name: StartupCity ambassador
+- name: StartupCity 2024 ambassador
   category: event
-  kicker: Ambassador
-  brand: StartupCity
-  tags: [Entrepreneurship]
-  image_link: https://www.facebook.com/BKEntrepreneurshipCenter
+  year: 2024
+  kicker: Startup challenge
+  brand: StartupCity 2024
+  image: images/projects/startupcity-2024.jpg
+  image_style: cover
+  image_position: center 40%
+  tags: [Entrepreneurship, Smart city]
+  role: Student ambassador
   facebook: https://www.facebook.com/photo/?fbid=2640232599461776&set=a.371740252977700
   links:
+    - label: Announcement
+      url: https://www.facebook.com/thanhdoanhn/posts/pfbid0ThPMMZuWSuGTazehDBdK9v6WP2zGKHETPWfA2nb4c5oXrfbKNBMFCp6rNNrX2H6Wl
     - label: BK Entrepreneurship Center
       url: https://www.facebook.com/BKEntrepreneurshipCenter
   description: >-
-    Student ambassador for the StartupCity entrepreneurship programme of the
-    <a href="https://www.facebook.com/BKEntrepreneurshipCenter" target="_blank" rel="noopener">HUST Student Innovation and Entrepreneurship Center</a>.
+    Student ambassador for "Thành phố sáng tạo thông minh" (StartupCity) 2024, the startup challenge
+    organised by the Hanoi Youth Union with <a href="https://hust.edu.vn/" target="_blank" rel="noopener">HUST</a> for students of universities,
+    academies and colleges across Hanoi. Teams proposed practical, innovative ideas to improve everyday life
+    and pitched for funding to build them; applications ran from 4 April to 4 May 2024.
