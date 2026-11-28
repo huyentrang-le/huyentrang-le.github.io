@@ -70,7 +70,7 @@ permalink: /about/
 
 {% if site.data.awards %}
 <div class="section-card">
-<h3>Awards</h3>
+<h3>Awards and recognition</h3>
 <ul>
 {% for award in site.data.awards %}
 <li>{% if award.url %}<a href="{{ award.url }}" target="_blank" rel="noopener">{{ award.name }}</a>{% include link-icon.html url=award.url %}{% else %}{{ award.name }}{% endif %}{% if award.detail %} {{ award.detail }}{% endif %}</li>
