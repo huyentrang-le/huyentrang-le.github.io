@@ -29,7 +29,24 @@
             - label: Read the notes
               url: https://cnam-ece.github.io/learning-materials/blog/why-deterministic-guarantees
             - label: GitHub
-              url: https://github.com/CNAM-ECE
+              url: https://github.com/CNAM-ECE/learning-materials
+        - course: PhD thesis
+          title: Thesis website on a Quarto template for Cnam doctoral theses
+          description: >-
+            The structure of my thesis as it is written: chapters, abstract and résumé,
+            glossary, acronyms and bibliography, published as a website from Quarto.
+          links:
+            - label: Thesis site
+              url: https://cnam-ece.github.io/quarto-cnam-thesis/
+            - label: GitHub
+              url: https://github.com/CNAM-ECE/quarto-cnam-thesis
+        - course: Doctoral training
+          title: Courses and materials from the doctoral school
+          description: >-
+            Kept alongside the research notes to trace the PhD pathway.
+          links:
+            - label: GitHub
+              url: https://github.com/CNAM-ECE/doctoral-training
     - title: "Blockchain and zero-knowledge proofs"
       place: "IBISC, Université d'Évry Paris-Saclay"
       term: 2025–2026
