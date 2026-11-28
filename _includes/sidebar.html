@@ -38,10 +38,10 @@
 </div>
 
 <div class="section-card home-card">
-{% include card-head.html title="Research" icon="lightbulb" tone="teal" url="/research/#topics" %}
+{% include card-head.html title="Research" icon="lightbulb" tone="teal" url="/research/" %}
 <ul class="home-list">
 {% for topic in site.data.research_topics limit:3 %}
-<li><a href="{{ '/research/#topics' | relative_url }}" class="home-list-title">{{ topic.title }}</a><span class="home-list-meta">{{ topic.summary }}</span></li>
+<li><a href="{{ '/research/' | relative_url }}" class="home-list-title">{{ topic.title }}</a><span class="home-list-meta">{{ topic.summary }}</span></li>
 {% endfor %}
 </ul>
 </div>

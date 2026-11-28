@@ -6,6 +6,11 @@ permalink: /research/
 
 # Research
 
+{% comment %}
+  Research topics are hidden for now; only publications are shown.
+  To bring them back, delete this comment block and its endcomment below.
+{% endcomment %}
+{% comment %}
 <nav class="page-tabs" aria-label="On this page" markdown="0">
 <a href="#topics">{% include icon.html name="lightbulb" class="tone-teal" %} Topics</a>
 <a href="#publications">{% include icon.html name="book-open" class="tone-blue" %} Publications</a>
@@ -25,6 +30,7 @@ permalink: /research/
 </div>
 {% endfor %}
 </div>
+{% endcomment %}
 
 <section id="publications" class="section-card">
 <h2 class="sec-title"><span class="icon-badge tone-blue">{% include icon.html name="book-open" %}</span>Publications</h2>

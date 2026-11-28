@@ -24,7 +24,7 @@ Before my PhD, I completed an M2 in Computer Networks at [Université d'Évry Pa
 I have worked on blockchain and zero-knowledge proofs for health and genomic data at [IBISC](https://www.ibisc.univ-evry.fr/), differential privacy for location data at the [Universidade do Porto](https://www.up.pt/feup/en/) (master's internship), and deep reinforcement learning for edge-cloud systems at the [BKCS lab](https://bkcs.hust.edu.vn/).
 
 <div class="section-card home-card" markdown="0">
-{% include card-head.html title="Research areas" icon="flask" tone="teal" url="/research/#topics" %}
+{% include card-head.html title="Research areas" icon="flask" tone="teal" url="/research/" %}
 <ul class="area-list">
 {% for area in site.data.research_areas %}
 <li id="area-{{ area.id }}" class="tone-{{ area.tone | default: 'teal' }}">
