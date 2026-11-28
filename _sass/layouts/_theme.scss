@@ -720,3 +720,10 @@ ol.bibliography {
 
   a { color: var(--accent); }
 }
+.home-hero-sub .profile-team {
+  display: inline-block;
+  margin-top: var(--space-1);
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}

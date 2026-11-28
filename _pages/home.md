@@ -7,7 +7,7 @@ permalink: /
 <section class="hero-panel" markdown="0">
 <p class="hero-eyebrow">Trustworthy networked systems</p>
 <h1 class="home-hero">{{ site.name }}</h1>
-<p class="home-hero-sub">{{ site.title }}, {{ site.institution }}</p>
+<p class="home-hero-sub">{{ site.title }}<br><span class="profile-team">{{ site.data.pi[0].lab_line | default: site.institution }}</span></p>
 <div class="chip-container">
 {% for area in site.data.research_areas %}{% for label in area.chips %}<a href="#area-{{ area.id }}" class="chip" title="{{ area.name }}">{{ label }}</a>{% endfor %}
 {% endfor %}</div>
