@@ -12,7 +12,7 @@
     title_fr: "Reconfiguration dynamique certifiée des réseaux TSN"
     degree: "PhD in Computer Systems Networking and Telecommunications"
     institutions: "<a href='https://www.cnam.fr/' target='_blank' rel='noopener'>Conservatoire national des arts et métiers (Cnam)</a> and <a href='https://www.ece.fr/' target='_blank' rel='noopener'>ECE Engineering School</a>"
-    labs: "<a href='https://www.ece.fr/en/research-focuses-and-structuring' target='_blank' rel='noopener'>LyRIDS</a> (ECE) and <a href='https://cedric.cnam.fr/' target='_blank' rel='noopener'>CEDRIC</a> (Cnam)"
+    labs: "<a href='https://www.ece.fr/en/research-focuses-and-structuring' target='_blank' rel='noopener'>LyRIDS</a> (ECE, SeRAS team) and <a href='https://cedric.cnam.fr/' target='_blank' rel='noopener'>CEDRIC</a> (Cnam)"
     doctoral_school: "École doctorale SMI (ED 432, Sciences des métiers de l'ingénieur)"
     start: "November 2026"
     end: "2029"
@@ -24,6 +24,7 @@
       derive provable worst-case latency bounds, and studies how to keep those
       guarantees certified when a TSN network is reconfigured at runtime.
     site: https://cnam-ece.github.io/quarto-cnam-thesis/
+    profile: https://www.ece.fr/en/phd-student/
     notes: https://cnam-ece.github.io/learning-materials/blog/why-deterministic-guarantees
     code: https://github.com/CNAM-ECE
   educationshort:

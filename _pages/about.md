@@ -45,9 +45,10 @@ permalink: /about/
 {% if phd.start %}<li><strong>Started:</strong> {{ phd.start }}</li>{% endif %}
 {% if phd.end %}<li><strong>Expected end:</strong> {{ phd.end }}</li>{% endif %}
 </ul>
-{% if phd.site or phd.notes or phd.code %}
+{% if phd.site or phd.profile or phd.notes or phd.code %}
 <div class="pub-actions">
 {% if phd.site %}{% include link-btn.html url=phd.site label="Thesis site" icon="book-open" %}{% endif %}
+{% if phd.profile %}{% include link-btn.html url=phd.profile label="ECE profile" icon="user" %}{% endif %}
 {% if phd.notes %}{% include link-btn.html url=phd.notes label="Learning notes" %}{% endif %}
 {% if phd.code %}{% include link-btn.html url=phd.code label="GitHub" %}{% endif %}
 </div>
