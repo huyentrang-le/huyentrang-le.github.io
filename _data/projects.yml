@@ -20,7 +20,7 @@
   image_style: cover
   image_position: 20% 78%
   tags: [LLM agents, MCP, Medical IoT, SDN]
-  authors: H.-T. Le, under the supervision of A. Imeri, N. Agoulmine and M. Hamidi
+  authors: Huyen-Trang Le, under the supervision of Adnan Imeri, Nazim Agoulmine and Massinissa Hamidi
   website: https://llm-intent-orchestration.vercel.app
   repo: https://github.com/D4GenHackathon/llm-intent-orchestration
   slides: https://docs.google.com/presentation/d/17n0wptI4n4wjyPATJ44HPGJ8dE6MdHPh/edit?usp=sharing
@@ -75,7 +75,7 @@
   image: https://shaker-genopole.github.io/deployment/logo.svg
   brand: Shaker Genopole
   tags: [Zero-knowledge proofs, Smart contracts, Sui, Health records]
-  authors: H.-T. Le and H.-H. Vuong, under the supervision of A. Imeri and N. Agoulmine
+  authors: Huyen-Trang Le and Huu-Hung Vuong, under the supervision of Adnan Imeri and Nazim Agoulmine
   website: https://shaker-genopole.github.io/deployment/
   details: https://genopole.agorize.com/web/en/challenges/618/teams/2643/participation
   slides: https://docs.google.com/presentation/d/17n0wptI4n4wjyPATJ44HPGJ8dE6MdHPh/edit?usp=sharing
@@ -99,7 +99,7 @@
   extra_images:
     - https://llmthings.github.io/demo/static/architecture/nursing-home-motivating-scenario.png
   tags: [Language agents, IoT orchestration, MAPE-K]
-  authors: A. Sadoudi, H.-T. Le, M. Hamidi
+  authors: Anaïs Sadoudi, Huyen-Trang Le and Massinissa Hamidi
   website: https://llmthings.github.io/demo/
   slides: https://jdse2026.github.io/slides/Oral_pres/13_SADOUDI_LLMThings.pdf
   program: https://jdse2026.github.io/program/
