@@ -103,6 +103,13 @@
   website: https://llmthings.github.io/demo/
   slides: https://jdse2026.github.io/slides/Oral_pres/13_SADOUDI_LLMThings.pdf
   program: https://jdse2026.github.io/program/
+  links:
+    - label: Press
+      url: https://laclepublique.fr/essonne/articles/2026/2026-11-28-evry-llmthings/
+      icon: newspaper
+    - label: University news
+      url: https://www.univ-evry.fr/toute-lactualite/actualites-recherche/une-etudiante-de-luniversite-evry-paris-saclay-co-laureate-de-la-meilleure-presentation-a-la-junior-conference-on-data-science-and-engineering-2026.html
+      icon: newspaper
   description: >-
     An experimentation platform for orchestrating IoT systems with language
     agents. Presented in the student session of <a href="https://jdse2026.github.io/program/" target="_blank" rel="noopener">JDSE 2026</a> (Junior Conference on
