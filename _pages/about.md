@@ -79,6 +79,17 @@ permalink: /about/
 </div>
 {% endif %}
 
+{% if site.data.press %}
+<div class="section-card">
+<h3>Press</h3>
+<ul>
+{% for item in site.data.press %}
+<li><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.name }}</a>{% include link-icon.html url=item.url %}{% if item.detail %} {{ item.detail }}{% endif %}</li>
+{% endfor %}
+</ul>
+</div>
+{% endif %}
+
 {% if site.data.funders %}
 <div class="section-card">
 <h4>Sponsors</h4>
