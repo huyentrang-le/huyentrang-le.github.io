@@ -25,9 +25,9 @@
   repo: https://github.com/D4GenHackathon/llm-intent-orchestration
   slides: https://docs.google.com/presentation/d/17n0wptI4n4wjyPATJ44HPGJ8dE6MdHPh/edit?usp=sharing
   links:
-    - label: LinkedIn post
+    - label: Post
       url: https://www.linkedin.com/feed/update/urn:li:activity:7483602348607483906/
-    - label: Genopole D4Gen recap
+    - label: Recap
       url: https://lnkd.in/p/ev372jeN
   description: >-
     The in-hospital AIoT component of HOPPERS (Healthcare-Oriented Privacy-Preserving
@@ -62,7 +62,7 @@
   repo: https://github.com/TTGenProject/safeproof-zkp
   slides: https://docs.google.com/presentation/d/1safyND00YSxTISNe_1uOfcl1YdIe6vnb/edit?usp=sharing
   links:
-    - label: Team recap (LinkedIn)
+    - label: Team post
       url: https://lnkd.in/p/eAn6Qi9b
   description: >-
     Built by our team at the <a href="https://womencourage.acm.org/2026/index.php/join-the-hackathon/" target="_blank" rel="noopener">ACM womENcourage™ 2026 Hackathon</a>. SafeProof is a
@@ -88,7 +88,7 @@
   details: https://genopole.agorize.com/web/en/challenges/618/teams/2643/participation
   slides: https://docs.google.com/presentation/d/17n0wptI4n4wjyPATJ44HPGJ8dE6MdHPh/edit?usp=sharing
   links:
-    - label: Genopole Shaker cohort
+    - label: Recap
       url: https://lnkd.in/p/e_guqqss
   description: >-
     Winning project of the <a href="https://genopole.agorize.com/web/en/challenges/618/teams/2643/participation" target="_blank" rel="noopener">Shaker Genopole Challenge</a>,
@@ -121,9 +121,9 @@
     - label: University news
       url: https://www.univ-evry.fr/toute-lactualite/actualites-recherche/une-etudiante-de-luniversite-evry-paris-saclay-co-laureate-de-la-meilleure-presentation-a-la-junior-conference-on-data-science-and-engineering-2026.html
       icon: newspaper
-    - label: LinkedIn post
+    - label: Post
       url: https://www.linkedin.com/feed/update/urn:li:activity:7510283029613895680/
-    - label: IBISC announcement
+    - label: IBISC post
       url: https://lnkd.in/p/ejzitBva
   description: >-
     An experimentation platform for orchestrating IoT systems with language
@@ -174,7 +174,7 @@
       icon: play
     - label: Club launch
       url: https://www.facebook.com/FinTechHUST/posts/pfbid0cT6xaY2ebkUe1RQqDq4RvH5KShmzTSYp31nsDqMSUdJYpvRJXo6KJtmhVMU6UmFQl
-    - label: HUST blockchain competition
+    - label: Post
       url: https://www.linkedin.com/feed/update/urn:li:activity:7428089858260381696/
 
 - name: NestQuant Tournament 2023
