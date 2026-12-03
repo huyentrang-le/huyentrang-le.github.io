@@ -38,7 +38,7 @@ permalink: /projects/
 {% if project.website or project.repo or project.docs or project.paper or project.program or project.details or project.slides or project.event or project.news or project.facebook or project.links %}
 <div class="pub-actions">
 {% if project.website %}{% include link-btn.html url=project.website label="Website" icon="globe" %}{% endif %}
-{% if project.details %}{% include link-btn.html url=project.details label="Program details" icon="trophy" %}{% endif %}
+{% if project.details %}{% include link-btn.html url=project.details label="Details" icon="trophy" %}{% endif %}
 {% if project.repo %}{% include link-btn.html url=project.repo label="Code" icon="github" %}{% endif %}
 {% if project.docs %}{% include link-btn.html url=project.docs label="Docs" icon="book-open" %}{% endif %}
 {% if project.paper %}{% include link-btn.html url=project.paper label="Paper" icon="cv" %}{% endif %}

@@ -118,12 +118,12 @@
     - label: Press
       url: https://laclepublique.fr/essonne/articles/2026/2026-11-28-evry-llmthings/
       icon: newspaper
-    - label: University news
+    - label: Uni news
       url: https://www.univ-evry.fr/toute-lactualite/actualites-recherche/une-etudiante-de-luniversite-evry-paris-saclay-co-laureate-de-la-meilleure-presentation-a-la-junior-conference-on-data-science-and-engineering-2026.html
       icon: newspaper
     - label: Post
       url: https://www.linkedin.com/feed/update/urn:li:activity:7510283029613895680/
-    - label: IBISC post
+    - label: IBISC
       url: https://lnkd.in/p/ejzitBva
   description: >-
     An experimentation platform for orchestrating IoT systems with language
@@ -141,7 +141,7 @@
   tags: [Web application, Competition]
   repo: https://github.com/huyentrang-le/foodtech
   links:
-    - label: Pencil Philosophy
+    - label: Organiser
       url: https://www.facebook.com/Pencil.Philosophy
   description: >-
     Web application built for the Coders &amp; Philosophers web creativity
@@ -169,10 +169,10 @@
     at the <a href="https://hust.edu.vn/vi/news/khoa-hoc-cong-nghe-dmst/bach-khoa-ha-noi-tien-phong-trong-cong-nghe-va-kinh-te-so-654873.html" target="_blank" rel="noopener">Korea–Vietnam Entrepreneurship Education Forum</a>,
     and appeared on national television (VTV2) as the student representative of the HUST Fintech Center.
   links:
-    - label: VTV2 feature
+    - label: VTV2
       url: https://www.facebook.com/lynnlihh0305/videos/1026734511827061/
       icon: play
-    - label: Club launch
+    - label: Launch
       url: https://www.facebook.com/FinTechHUST/posts/pfbid0cT6xaY2ebkUe1RQqDq4RvH5KShmzTSYp31nsDqMSUdJYpvRJXo6KJtmhVMU6UmFQl
     - label: Post
       url: https://www.linkedin.com/feed/update/urn:li:activity:7428089858260381696/
@@ -190,7 +190,7 @@
   links:
     - label: Launch
       url: https://www.facebook.com/FinTechHUST/posts/pfbid0cT6xaY2ebkUe1RQqDq4RvH5KShmzTSYp31nsDqMSUdJYpvRJXo6KJtmhVMU6UmFQl
-    - label: Call for teams
+    - label: Call
       url: https://www.facebook.com/huyentrangle.hazel/posts/pfbid0GFiUcijzuavaQFE5MmvHVpr4owSJk2zPKwg2Cs6bsnXESAfNY4ZDwGdHvJtBbMDJl
     - label: Results
       url: https://www.facebook.com/FinTechHUST/posts/pfbid029HXbPRZwab58h4J9eFTgLtbFkRz2AeeRDqbCpQFVY1dv8oDcYEXCApaYbEV5vPvgl
@@ -236,9 +236,9 @@
   role: Head of the extracurricular activities committee, speaker and student representative
   facebook: https://www.facebook.com/clbphapbachkhoa/
   links:
-    - label: Language workshop
+    - label: Workshop
       url: https://www.facebook.com/clbphapbachkhoa/posts/pfbid0rnQovUiDBo7PJW3KvNQJby6NorzBpLrgja9LXBya1Th5ygXCybiQ699t1C3idWoWl
-    - label: Charity trip
+    - label: Charity
       url: https://www.facebook.com/clbphapbachkhoa/posts/pfbid0RJoGaP9WM5jjpk9sTaXg37wyX6tzrqmrSYWSEuv3U65UHBvqP5njxmSKe6cSpUDBl
   description: >-
     Led the extracurricular activities of the French-speaking club of <a href="https://hust.edu.vn/" target="_blank" rel="noopener">HUST</a> (Club francophone de l'IPH) and organised
@@ -259,11 +259,11 @@
   role: Student ambassador
   facebook: https://www.facebook.com/photo/?fbid=2640232599461776&set=a.371740252977700
   links:
-    - label: Announcement
+    - label: Announce
       url: https://www.facebook.com/thanhdoanhn/posts/pfbid0ThPMMZuWSuGTazehDBdK9v6WP2zGKHETPWfA2nb4c5oXrfbKNBMFCp6rNNrX2H6Wl
     - label: Final
       url: https://www.facebook.com/thanhdoanhn/posts/pfbid025zjo4bgmZMqnbUodZgq771bexx3QNZYyrAvXh2F3WfdCaMvjgdSUDCESU94utWjGl
-    - label: BK Entrepreneurship Center
+    - label: BK Center
       url: https://www.facebook.com/BKEntrepreneurshipCenter
   description: >-
     Student ambassador for "Thành phố sáng tạo thông minh" (StartupCity) 2024, the startup challenge
