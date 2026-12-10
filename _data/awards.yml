@@ -1,59 +1,57 @@
 # Awards and honors, shown on the About page.
 # Each entry needs: name
 # Optional: url (links the name), detail (extra text or HTML after the name)
-- name: Winning Team, Shaker Genopole Challenge (2026)
+- name: Winning Team, Shaker Genopole Challenge 2026
   url: https://genopole.agorize.com/web/en/challenges/618/teams/2643/participation
 
 - name: Best Presentation Award, JDSE 2026
   url: https://www.ibisc.univ-evry.fr/anais-sadoudi-et-huyen-trang-le-recoivent-le-best-presentation-award-a-la-jdse-2026-english-version-below/
-  detail: '(<a href="https://www.linkedin.com/in/huyentrang-le/overlay/Honor/1151036155/treasury/" target="_blank" rel="noopener">certificate</a>)'
+  detail: '· <a href="https://www.linkedin.com/in/huyentrang-le/overlay/Honor/1151036155/treasury/" target="_blank" rel="noopener">certificate</a>'
 
 - name: ACM womENcourage™ 2026 Conference Scholarship
   url: https://womencourage.acm.org/2026/
-  detail: '(<a href="https://www.linkedin.com/in/huyentrang-le/overlay/Honor/1756837949/treasury/" target="_blank" rel="noopener">participation certificate</a>)'
+  detail: '· <a href="https://www.linkedin.com/in/huyentrang-le/overlay/Honor/1756837949/treasury/" target="_blank" rel="noopener">certificate</a>'
 
-- name: IBISC Laboratory Intern Scholarship, Université d'Évry Paris-Saclay (2025–2026)
+- name: IBISC Laboratory Intern Scholarship, 2025–2026
   url: https://www.ibisc.univ-evry.fr/
 
-- name: IDEX Paris-Saclay International Internship Scholarship (2025–2026)
+- name: IDEX Paris-Saclay International Internship Scholarship, 2025–2026
   url: https://www.universite-paris-saclay.fr/admission/bourses-et-aides-financieres/bourses-de-stage-linternational-idex
 
-- name: Erasmus+ Mobility Grant for internship (2025)
+- name: Erasmus+ Mobility Grant, 2025
   url: https://erasmus-plus.ec.europa.eu/
 
-- name: Studely Excellence Scholarship (2024–2025)
+- name: Studely Excellence Scholarship, 2024–2025
   url: https://www.studely.com/en/bourse/destination/
-  detail: '(one of 30 international students)'
 
-- name: Research Exchange Scholarship (2024–2025)
+- name: EBA Research Exchange Scholarship, University of Tokyo and HUST, 2024–2025
   url: https://eba.soi.asia
-  detail: 'and <a href="https://www.linkedin.com/in/huyentrang-le/overlay/Honor/1465346784/treasury/?profileId=ACoAADMIRtkBpylS32z_gHIFHjO7teGONOlT-gA" target="_blank" rel="noopener">Outstanding Student Nomination (2023)</a>, EBA programme with the University of Tokyo and HUST'
 
-- name: StartupCity 2024 Ambassador (Smart & Innovative City), Hanoi Youth Union (2024)
+- name: EBA Outstanding Student Nomination, 2023
+  url: https://www.linkedin.com/in/huyentrang-le/overlay/Honor/1465346784/treasury/
+
+- name: StartupCity Ambassador, Hanoi Youth Union, 2024
   url: https://www.facebook.com/thanhdoanhn/posts/pfbid0ThPMMZuWSuGTazehDBdK9v6WP2zGKHETPWfA2nb4c5oXrfbKNBMFCp6rNNrX2H6Wl
 
-- name: Young Leadership Ambassador, BK Fintech student representative in the Vietnam–Korea Collaboration &amp; Hub Network (2023)
+- name: Young Leadership Ambassador, Korea–Vietnam Entrepreneurship Education Forum, 2023
   url: https://www.linkedin.com/in/huyentrang-le/overlay/Honor/1464948107/treasury/
-  detail: 'at the <a href="https://hust.edu.vn/vi/news/khoa-hoc-cong-nghe-dmst/bach-khoa-ha-noi-tien-phong-trong-cong-nghe-va-kinh-te-so-654873.html" target="_blank" rel="noopener">Korea–Vietnam Entrepreneurship Education Forum</a>'
 
-- name: Organiser, Vietnam–France hackathons and workshops (NestQuant 2023, Chat'Innov AUF 2023)
+- name: Organiser, Vietnam–France hackathons and workshops, 2023
   url: https://hust.edu.vn/vi/news/khoa-hoc-cong-nghe-dmst/bach-khoa-ha-noi-khuyen-khich-sinh-vien-su-dung-cong-nghe-moi-654914.html
 
-- name: Student of 5 Merits, HUST (2022–2023)
+- name: Student of 5 Merits, HUST, 2022–2023
   url: https://www.facebook.com/photo/?fbid=3304889056396007&set=a.762675399191264
-  detail: '(<a href="https://www.linkedin.com/in/huyentrang-le/overlay/Honor/1263399253/treasury/" target="_blank" rel="noopener">Excellent Student certificate</a>)'
+  detail: '· <a href="https://www.linkedin.com/in/huyentrang-le/overlay/Honor/1263399253/treasury/" target="_blank" rel="noopener">certificate</a>'
 
-- name: Certificate of Merit for contributions to the HUST Youth Union, Student Association and Volunteer Team (2022–2025)
-  url: https://www.linkedin.com/in/huyentrang-le/overlay/Honor/1264044485/treasury/?profileId=ACoAADMIRtkBpylS32z_gHIFHjO7teGONOlT-gA
+- name: Certificate of Merit, HUST Youth Union and Student Association, 2022–2025
+  url: https://www.linkedin.com/in/huyentrang-le/overlay/Honor/1264044485/treasury/
 
-- name: Organiser, francophone education and career orientation events, CFI × HUST (2022)
+- name: Organiser, francophone career orientation events, CFI and HUST, 2022
   url: https://www.linkedin.com/in/huyentrang-le/overlay/Honor/1263713590/treasury/
-  detail: '("University: Not afraid to learn" and "Education is about profession" workshops)'
 
-- name: Silver Medal, French Language Race Competition (2022)
+- name: Silver Medal, French Language Race, Embassy of France in Vietnam, 2022
   url: https://www.auf.org/nouvelles/actualites/plus-de-1-500-coureurs-la-premiere-course-de-la-francophonie-au-vietnam/
-  detail: 'organised by the <a href="https://vn.diplomatie.gouv.fr/fr" target="_blank" rel="noopener">Embassy of France in Vietnam</a>'
 
-- name: Top 10, Coders & Philosophers Web Creativity Competition (2021–2022)
+- name: Top 10, Coders & Philosophers Web Creativity Competition, 2021–2022
   url: https://github.com/huyentrang-le/foodtech
-  detail: '(<a href="https://www.linkedin.com/in/huyentrang-le/overlay/Honor/1264133690/treasury/" target="_blank" rel="noopener">certificate</a>)'
+  detail: '· <a href="https://www.linkedin.com/in/huyentrang-le/overlay/Honor/1264133690/treasury/" target="_blank" rel="noopener">certificate</a>'
