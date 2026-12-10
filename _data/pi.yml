@@ -8,7 +8,7 @@
   # Labs and teams, the second line under the name (home hero, home profile card, About page).
   # SeRAS links to ECE's LyRIDS teams page, ECE to ECE's PhD student list,
   # ROC to the ROC team page of CEDRIC.
-  lab_line: "Team <a href='https://www.ece.fr/en/structuring-research-the-axes-of-lyrids/' target='_blank' rel='noopener'>SeRAS</a>, <a href='https://www.ece.fr/en/research-focuses-and-structuring' target='_blank' rel='noopener'>LyRIDS</a> (<a href='https://www.ece.fr/en/phd-student/' target='_blank' rel='noopener'>ECE</a>) and Team <a href='https://roc.cnam.fr/' target='_blank' rel='noopener'>ROC</a>, <a href='https://cedric.cnam.fr/' target='_blank' rel='noopener'>CEDRIC</a> (<a href='https://cnam.fr' target='_blank' rel='noopener'>Cnam</a>), Paris"
+  lab_line: "Team <a href='https://www.ece.fr/en/structuring-research-the-axes-of-lyrids/' target='_blank' rel='noopener'>SeRAS</a>, <a href='https://www.ece.fr/en/research-focuses-and-structuring' target='_blank' rel='noopener'>LyRIDS</a> (<a href='https://www.ece.fr/les-doctorants-ece/' target='_blank' rel='noopener'>ECE</a>) and Team <a href='https://roc.cnam.fr/' target='_blank' rel='noopener'>ROC</a>, <a href='https://cedric.cnam.fr/' target='_blank' rel='noopener'>CEDRIC</a> (<a href='https://cnam.fr' target='_blank' rel='noopener'>Cnam</a>), Paris"
   # PhD thesis, shown in its own card on the About page.
   # Fill in supervisors as a list, e.g. ["Prof. A", "Dr. B"]; leave empty to hide.
   phd:
@@ -28,7 +28,7 @@
       derive provable worst-case latency bounds, and studies how to keep those
       guarantees certified when a TSN network is reconfigured at runtime.
     site: https://cnam-ece.github.io/quarto-cnam-thesis/
-    profile: https://www.ece.fr/en/phd-student/
+    profile: https://www.ece.fr/les-doctorants-ece/
     notes: https://cnam-ece.github.io/learning-materials/blog/why-deterministic-guarantees
     code: https://github.com/CNAM-ECE
   educationshort:
