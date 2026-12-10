@@ -141,7 +141,7 @@
   brand: FoodTech
   image: images/projects/pencil-philosophy.png
   image_link: https://www.facebook.com/Pencil.Philosophy
-  tags: [Web application, Competition]
+  tags: [E-Commerce website, Monolithic architecture]
   repo: https://github.com/huyentrang-le/foodtech
   links:
     - label: Organiser
