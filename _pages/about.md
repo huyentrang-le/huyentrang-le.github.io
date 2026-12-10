@@ -73,7 +73,7 @@ permalink: /about/
 <h3>Awards and recognition</h3>
 <ul>
 {% for award in site.data.awards %}
-<li>{% if award.url %}<a href="{{ award.url }}" target="_blank" rel="noopener">{{ award.name }}</a>{% include link-icon.html url=award.url %}{% else %}{{ award.name }}{% endif %}{% if award.detail %} {{ award.detail }}{% endif %}</li>
+<li>{% if award.url %}<a href="{{ award.url }}" target="_blank" rel="noopener">{{ award.name }}</a>{% include link-icon.html url=award.url %}{% else %}{{ award.name }}{% endif %}{% if award.certificate %} <a href="{{ award.certificate }}" target="_blank" rel="noopener" title="Certificate" aria-label="Certificate">{% include link-icon.html url=award.certificate %}</a>{% endif %}{% if award.detail %} {{ award.detail }}{% endif %}</li>
 {% endfor %}
 </ul>
 </div>
