@@ -175,7 +175,6 @@ I have worked on blockchain and zero-knowledge proofs for health and genomic dat
 <a class="sig-more" href="{{ '/contact/' | relative_url }}">Maps {% include icon.html name="arrow-up" class="sig-arrow" %}</a></div>
 <div class="section-card home-card sig-panel">
 <ul class="home-list compact sig-contact">
-{% if site.email %}<li class="sig-contact-mail"><a href="mailto:{{ site.email }}" class="home-list-title">{{ site.email }}</a></li>{% endif %}
 {% for loc in site.data.locations %}
 <li><span class="home-list-title">{{ loc.lab | default: loc.name }}</span><span class="home-list-meta">{{ loc.address | remove: ", France" }}</span>{% if loc.minimap %}{% include {{ loc.minimap }} lat=loc.lat lon=loc.lon %}{% endif %}</li>
 {% endfor %}

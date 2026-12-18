@@ -520,9 +520,9 @@ body {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--space-4);
-  align-items: start;
+  align-items: stretch;
 
-  .section-card { margin: 0; }
+  .section-card { margin: 0; height: 100%; }
   .card-head .sec-title { font-size: 1.1rem; margin: 0; &::after { display: none; } }
 }
 
@@ -710,3 +710,7 @@ body {
   font-size: 1.5rem;
   &::after { display: none; }
 }
+
+// Boxes that share a line keep the same height
+.sig-areas, .sig-work { align-items: stretch; }
+.sig-work > .sig-card { height: 100%; }
