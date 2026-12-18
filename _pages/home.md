@@ -96,22 +96,22 @@ I have worked on blockchain and zero-knowledge proofs for health and genomic dat
 {% endif %}
 
 {% capture selected %}{% bibliography --query @*[selected=true] --template bibcompact %}{% endcapture %}
-<section class="sig-section" id="highlights" markdown="0">
-<div class="sig-head"><div><p class="sig-label">Highlights</p>
-<h2 class="sig-title">Papers, news and the rest</h2></div></div>
-<div class="sig-boxes">
-
 {% if selected contains "pub-compact" %}
-<div class="section-card home-card sig-box-wide">
-{% include card-head.html title="Selected publications" icon="book-open" tone="blue" url="/research/#publications" %}
+<section class="sig-section" id="publications" markdown="0">
+<div class="sig-head"><div><p class="sig-label">Publications</p>
+<h2 class="sig-title">Selected publications</h2></div>
+<a class="sig-more" href="{{ '/research/#publications' | relative_url }}">View more {% include icon.html name="arrow-up" class="sig-arrow" %}</a></div>
+<div class="section-card home-card sig-panel">
 <div class="pub-compact-list">
 {{ selected }}
-</div>
-</div>
-{% endif %}
+</div></div>
+</section>{% endif %}
 
-<div class="section-card home-card">
-{% include card-head.html title="News" icon="newspaper" tone="rose" url="/allnews.html" more="All news" %}
+<section class="sig-section" id="news" markdown="0">
+<div class="sig-head"><div><p class="sig-label">Updates</p>
+<h2 class="sig-title">News</h2></div>
+<a class="sig-more" href="{{ '/allnews.html' | relative_url }}">All news {% include icon.html name="arrow-up" class="sig-arrow" %}</a></div>
+<div class="section-card home-card sig-panel">
 <div class="news-timeline">
 {% for article in site.data.news limit:3 %}
 <div class="news-item">
@@ -119,33 +119,39 @@ I have worked on blockchain and zero-knowledge proofs for health and genomic dat
 <div class="news-headline">{{ article.headline }}</div>
 </div>
 {% endfor %}
-</div>
-</div>
-
+</div></div>
+</section>
 {% if site.data.research_topics %}
-<div class="section-card home-card">
-{% include card-head.html title="Research" icon="lightbulb" tone="teal" url="/research/" %}
+<section class="sig-section" id="topics" markdown="0">
+<div class="sig-head"><div><p class="sig-label">Research</p>
+<h2 class="sig-title">Research topics</h2></div>
+<a class="sig-more" href="{{ '/research/' | relative_url }}">View more {% include icon.html name="arrow-up" class="sig-arrow" %}</a></div>
+<div class="section-card home-card sig-panel">
 <ul class="home-list">
 {% for topic in site.data.research_topics limit:3 %}
 <li><a href="{{ '/research/' | relative_url }}" class="home-list-title">{{ topic.title }}</a><span class="home-list-meta">{{ topic.summary }}</span></li>
 {% endfor %}
-</ul>
-</div>
-{% endif %}
+</ul></div>
+</section>{% endif %}
 
 {% if site.data.awards %}
-<div class="section-card home-card">
-{% include card-head.html title="Awards and recognition" icon="trophy" tone="amber" url="/about/" %}
+<section class="sig-section" id="recognition" markdown="0">
+<div class="sig-head"><div><p class="sig-label">Recognition</p>
+<h2 class="sig-title">Awards and recognition</h2></div>
+<a class="sig-more" href="{{ '/about/' | relative_url }}">View more {% include icon.html name="arrow-up" class="sig-arrow" %}</a></div>
+<div class="section-card home-card sig-panel">
 <ul class="award-list">
 {% for award in site.data.awards limit:4 %}
 <li>{% if award.url %}<a href="{{ award.url }}" target="_blank" rel="noopener">{{ award.name }}</a>{% include link-icon.html url=award.url %}{% else %}{{ award.name }}{% endif %}</li>
 {% endfor %}
-</ul>
-</div>
-{% endif %}
+</ul></div>
+</section>{% endif %}
 
-<div class="section-card home-card">
-{% include card-head.html title="Teaching" icon="graduation-cap" tone="green" url="/teaching/" %}
+<section class="sig-section" id="teaching" markdown="0">
+<div class="sig-head"><div><p class="sig-label">Courses</p>
+<h2 class="sig-title">Teaching</h2></div>
+<a class="sig-more" href="{{ '/teaching/' | relative_url }}">View more {% include icon.html name="arrow-up" class="sig-arrow" %}</a></div>
+<div class="section-card home-card sig-panel">
 {% if site.data.teaching and site.data.teaching.size > 0 %}
 <ul class="home-list compact">
 {% for c in site.data.teaching limit:3 %}
@@ -154,32 +160,33 @@ I have worked on blockchain and zero-knowledge proofs for health and genomic dat
 </ul>
 {% else %}
 <p class="home-card-note">Network courses coming soon.</p>
-{% endif %}
-</div>
-
+{% endif %}</div>
+</section>
 {% if site.data.learning %}
-<div class="section-card home-card">
-{% include card-head.html title="Learning materials" icon="notebook" tone="teal" url="/learning/" %}
+<section class="sig-section" id="learning" markdown="0">
+<div class="sig-head"><div><p class="sig-label">Resources</p>
+<h2 class="sig-title">Learning materials</h2></div>
+<a class="sig-more" href="{{ '/learning/' | relative_url }}">View more {% include icon.html name="arrow-up" class="sig-arrow" %}</a></div>
+<div class="section-card home-card sig-panel">
 <ul class="home-list compact">
 {% for cat in site.data.learning %}
 {% assign n = 0 %}{% for g in cat.groups %}{% assign n = n | plus: g.items.size %}{% endfor %}
 <li class="tone-{{ cat.tone }}"><a href="{{ '/learning/#' | append: cat.id | relative_url }}" class="home-list-title">{% include icon.html name=cat.icon class="home-list-icon" %}{{ cat.title }}</a><span class="home-list-meta">{{ n }} items in {{ cat.groups.size }} group{% if cat.groups.size != 1 %}s{% endif %}</span></li>
 {% endfor %}
-</ul>
-</div>
-{% endif %}
+</ul></div>
+</section>{% endif %}
 
 {% if site.data.locations %}
-<div class="section-card home-card sig-box-wide">
-{% include card-head.html title="Contact" icon="map-pin" tone="violet" url="/contact/" more="Maps" %}
+<section class="sig-section" id="contact" markdown="0">
+<div class="sig-head"><div><p class="sig-label">Get in touch</p>
+<h2 class="sig-title">Contact</h2></div>
+<a class="sig-more" href="{{ '/contact/' | relative_url }}">Maps {% include icon.html name="arrow-up" class="sig-arrow" %}</a></div>
+<div class="section-card home-card sig-panel">
 <ul class="home-list compact sig-contact">
 {% if site.email %}<li class="sig-contact-mail"><a href="mailto:{{ site.email }}" class="home-list-title">{{ site.email }}</a></li>{% endif %}
 {% for loc in site.data.locations %}
 <li><span class="home-list-title">{{ loc.lab | default: loc.name }}</span><span class="home-list-meta">{{ loc.address | remove: ", France" }}</span>{% if loc.minimap %}{% include {{ loc.minimap }} lat=loc.lat lon=loc.lon %}{% endif %}</li>
 {% endfor %}
-</ul>
-</div>
-{% endif %}
+</ul></div>
+</section>{% endif %}
 
-</div>
-</section>
