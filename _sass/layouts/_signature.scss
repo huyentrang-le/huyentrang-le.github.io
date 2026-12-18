@@ -732,7 +732,8 @@ body {
 }
 
 // Let research tiles shrink to the screen on phones
-.sig-areas > .sig-area { min-width: 0; }
+.sig-areas > .sig-area { min-width: 0; grid-template-columns: minmax(0, 1fr); }
+.sig-areas > .sig-area > * { min-width: 0; overflow-wrap: anywhere; }
 @media (max-width: 900px) {
   .sig-areas { grid-template-columns: minmax(0, 1fr); }
 }
