@@ -45,6 +45,11 @@ Pushing to the `main` branch builds the site and deploys it with GitHub Actions.
 
 This site is built on the [academic-website-template](https://github.com/sbryngelson/academic-website-template) by [Spencer Bryngelson](https://github.com/sbryngelson), released under the [MIT License](LICENSE). Many thanks for the design and the Jekyll setup.
 
+The design also mixes ideas from:
+
+- the [U&I Lab.](https://uilab.kr/) website design, also credited on [Massinissa Hamidi's website](https://hamidimassinissa.github.io/)
+- the [Zolt portfolio template](https://shadcnstudio.com/templates/zolt-portfolio-template-free) by shadcn/studio
+
 ## Contact
 
 - Email: lehuyentrang.workmail@gmail.com
