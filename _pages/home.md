@@ -5,30 +5,47 @@ permalink: /
 ---
 {% assign pi = site.data.pi[0] %}
 <section class="sig-hero" markdown="0">
+<div class="sig-hero-card">
+<div class="profile-card">
+<a href="{{ '/about/' | relative_url }}" aria-label="About">
+<img src="{{ site.photo | prepend: '/images/' | relative_url }}?v={{ site.time | date: '%s' }}" class="profile-photo" alt="{{ site.name }}" width="140" height="140" fetchpriority="high">
+</a>
+<h1 class="profile-name">{{ site.name }}</h1>
+<p class="profile-title">{{ site.title }}</p>
+<p class="profile-institution profile-team">{{ pi.lab_line | default: site.institution }}</p>
+<div class="profile-links">
+{% if site.email %}<a href="mailto:{{ site.email }}" class="icon-link brand-email" title="Email" aria-label="Email">{% include icon.html name="envelope" %}</a>{% endif %}
+{% if site.links.cv and site.links.cv != "" %}<a href="{{ site.links.cv | prepend: '/' | relative_url }}" class="icon-link brand-cv" title="CV" aria-label="CV">{% include icon.html name="cv" %}</a>{% endif %}
+{% if site.links.google_scholar and site.links.google_scholar != "" %}<a href="{{ site.links.google_scholar }}" class="icon-link brand-scholar" title="Google Scholar" aria-label="Google Scholar">{% include icon.html name="google-scholar" %}</a>{% endif %}
+{% if site.links.github and site.links.github != "" %}<a href="{{ site.links.github }}" class="icon-link brand-github" title="GitHub" aria-label="GitHub">{% include icon.html name="github" %}</a>{% endif %}
+{% if site.links.researchgate and site.links.researchgate != "" %}<a href="{{ site.links.researchgate }}" class="icon-link brand-scholar" title="ResearchGate" aria-label="ResearchGate">{% include icon.html name="researchgate" %}</a>{% endif %}
+{% if site.links.orcid and site.links.orcid != "" %}<a href="{{ site.links.orcid }}" class="icon-link brand-orcid" title="ORCID" aria-label="ORCID">{% include icon.html name="orcid" %}</a>{% endif %}
+{% if site.links.twitter and site.links.twitter != "" %}<a href="{{ site.links.twitter }}" class="icon-link brand-x" title="Twitter" aria-label="Twitter">{% include icon.html name="x-twitter" %}</a>{% endif %}
+{% if site.links.linkedin and site.links.linkedin != "" %}<a href="{{ site.links.linkedin }}" class="icon-link brand-linkedin" title="LinkedIn" aria-label="LinkedIn">{% include icon.html name="linkedin" %}</a>{% endif %}
+</div>
+{% if site.data.pi[0].educationshort %}
+<ul class="profile-education">
+{% for education in site.data.pi[0].educationshort %}
+<li>{{ education | replace: "-","&#8211;" }}</li>
+{% endfor %}
+</ul>
+{% endif %}
+<a class="view-more" href="{{ '/about/' | relative_url }}">More about me &rarr;</a>
+</div>
+</div>
 <div class="sig-hero-text">
 <p class="sig-status"><span class="sig-dot" aria-hidden="true"></span>PhD candidate, Cnam and ECE Paris, 2026–2029</p>
-<h1 class="sig-name">Huyen-Trang Le</h1>
-<p class="sig-position">{{ site.title }}</p>
-<p class="sig-role">I build networked systems whose <em class="sig-mark tone-teal">timing</em> and <em class="sig-mark tone-violet">privacy</em> can be proven.</p>
-<p class="sig-lab">{{ pi.lab_line | default: site.institution }}</p>
+<p class="sig-statement">I build networked systems whose <em class="sig-mark tone-teal">timing</em> and <em class="sig-mark tone-violet">privacy</em> can be proven.</p>
+<p class="sig-role">Provable worst-case bounds for time-sensitive networks, and zero-knowledge proofs for sharing health data without revealing it.</p>
 <div class="sig-actions">
 <a class="sig-btn sig-btn-solid" href="{{ '/research/' | relative_url }}">{% include icon.html name="flask" %} Research</a>
-<a class="sig-btn" href="{{ '/about/' | relative_url }}">{% include icon.html name="user" %} About me</a>
+<a class="sig-btn" href="{{ '/projects/' | relative_url }}">{% include icon.html name="code" %} Projects</a>
 <a class="sig-btn" href="{{ '/contact/' | relative_url }}">{% include icon.html name="envelope" %} Contact</a>
 </div>
+<p class="sig-label">Research interests</p>
 <ul class="sig-chips" aria-label="Research interests">
 {% for area in site.data.research_areas %}{% for label in area.chips %}<li><a class="tone-{{ area.tone | default: 'teal' }}" href="#area-{{ area.id }}" title="{{ area.name }}">{{ label }}</a></li>{% endfor %}
 {% endfor %}</ul>
-<div class="sig-social">
-{% if site.links.google_scholar and site.links.google_scholar != "" %}<a href="{{ site.links.google_scholar }}" class="icon-link brand-scholar" title="Google Scholar" aria-label="Google Scholar">{% include icon.html name="google-scholar" %}</a>{% endif %}
-{% if site.links.orcid and site.links.orcid != "" %}<a href="{{ site.links.orcid }}" class="icon-link brand-orcid" title="ORCID" aria-label="ORCID">{% include icon.html name="orcid" %}</a>{% endif %}
-{% if site.links.github and site.links.github != "" %}<a href="{{ site.links.github }}" class="icon-link brand-github" title="GitHub" aria-label="GitHub">{% include icon.html name="github" %}</a>{% endif %}
-{% if site.links.linkedin and site.links.linkedin != "" %}<a href="{{ site.links.linkedin }}" class="icon-link brand-linkedin" title="LinkedIn" aria-label="LinkedIn">{% include icon.html name="linkedin" %}</a>{% endif %}
-{% if site.email %}<a href="mailto:{{ site.email }}" class="icon-link brand-email" title="Email" aria-label="Email">{% include icon.html name="envelope" %}</a>{% endif %}
-</div>
-</div>
-<div class="sig-portrait">
-<img src="{{ site.photo | prepend: '/images/' | relative_url }}?v={{ site.time | date: '%s' }}" alt="{{ site.name }}" width="330" height="330" fetchpriority="high">
 </div>
 </section>
 

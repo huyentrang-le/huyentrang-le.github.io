@@ -166,11 +166,33 @@ body {
 .sig-hero {
   display: grid;
   position: relative;
-  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  grid-template-columns: minmax(300px, 380px) minmax(0, 1fr);
   align-items: center;
   gap: var(--space-12);
   padding: var(--space-16) 0 var(--space-12);
 }
+
+// Profile card from the old sidebar, now the left side of the hero
+.sig-hero-card {
+  .profile-card { margin: 0; }
+  h1.profile-name {
+    margin: var(--space-3) 0 var(--space-1);
+    &::after { display: none; }
+  }
+}
+
+.sig-statement {
+  max-width: 34rem;
+  margin: 0 0 var(--space-4);
+  font-family: var(--sig-serif);
+  font-size: clamp(1.75rem, 3.4vw, 2.6rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+}
+
+.sig-hero-text .sig-label { margin-top: var(--space-2); }
 
 .sig-status {
   display: inline-flex;
@@ -596,7 +618,8 @@ body {
 
 // ----- Tablets and phones -----
 @media (max-width: 900px) {
-  .sig-hero { grid-template-columns: 1fr; gap: var(--space-10); padding-top: var(--space-10); }
+  .sig-hero { grid-template-columns: 1fr; gap: var(--space-8); padding-top: var(--space-8); }
+  .sig-hero-card { max-width: 420px; width: 100%; margin: 0 auto; }
   .sig-portrait { order: -1; width: min(70%, 260px); }
   .sig-proof-a { left: -1.5rem; }
   .sig-proof-b { right: -1.5rem; }
