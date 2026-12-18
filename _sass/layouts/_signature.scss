@@ -730,3 +730,9 @@ body {
     align-content: start;
   }
 }
+
+// Let research tiles shrink to the screen on phones
+.sig-areas > .sig-area { min-width: 0; }
+@media (max-width: 900px) {
+  .sig-areas { grid-template-columns: minmax(0, 1fr); }
+}
