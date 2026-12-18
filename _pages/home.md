@@ -7,8 +7,8 @@ permalink: /
 <section class="sig-hero" markdown="0">
 <div class="sig-hero-text">
 <p class="sig-status"><span class="sig-dot" aria-hidden="true"></span>PhD candidate, Cnam and ECE Paris, 2026–2029</p>
-<p class="sig-hello">Hello, I'm</p>
 <h1 class="sig-name">Huyen-Trang Le</h1>
+<p class="sig-position">{{ site.title }}</p>
 <p class="sig-role">I build networked systems whose <em class="sig-mark tone-teal">timing</em> and <em class="sig-mark tone-violet">privacy</em> can be proven.</p>
 <p class="sig-lab">{{ pi.lab_line | default: site.institution }}</p>
 <div class="sig-actions">
@@ -29,8 +29,6 @@ permalink: /
 </div>
 <div class="sig-portrait">
 <img src="{{ site.photo | prepend: '/images/' | relative_url }}?v={{ site.time | date: '%s' }}" alt="{{ site.name }}" width="330" height="330" fetchpriority="high">
-<p class="sig-proof sig-proof-a tone-teal"><span class="sig-proof-k">Network calculus</span>Provable worst-case bound</p>
-<p class="sig-proof sig-proof-b tone-violet"><span class="sig-proof-k">Zero-knowledge</span>Verified, nothing revealed</p>
 </div>
 </section>
 
