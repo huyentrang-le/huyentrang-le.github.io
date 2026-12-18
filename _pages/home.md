@@ -30,7 +30,11 @@ permalink: /
 {% endfor %}
 </ul>
 {% endif %}
-<a class="view-more" href="{{ '/about/' | relative_url }}">More about me &rarr;</a>
+<div class="sig-actions">
+<a class="sig-btn sig-btn-solid" href="{{ '/research/' | relative_url }}">{% include icon.html name="flask" %} Research</a>
+<a class="sig-btn" href="{{ '/about/' | relative_url }}">{% include icon.html name="user" %} About me</a>
+<a class="sig-btn" href="{{ '/contact/' | relative_url }}">{% include icon.html name="envelope" %} Contact</a>
+</div>
 </div>
 </div>
 <div class="sig-hero-text">
@@ -46,11 +50,6 @@ On the data side, I build blockchain platforms with zero-knowledge proofs and de
 My thesis uses deterministic <a href="https://en.wikipedia.org/wiki/Network_calculus">network calculus</a> to keep worst-case latency guarantees certified while <a href="https://1.ieee802.org/tsn/">Time-Sensitive Networks</a> are reconfigured at runtime.</p>
 <p>Before my PhD, I completed an M2 in Computer Networks at <a href="https://www.univ-evry.fr/">Université d'Évry Paris-Saclay</a> and an engineering degree in Computer Science at <a href="https://hust.edu.vn/">HUST</a>, Hanoi.
 I have worked on blockchain and zero-knowledge proofs for health and genomic data at <a href="https://www.ibisc.univ-evry.fr/">IBISC</a>, differential privacy for location data at the <a href="https://www.up.pt/feup/en/">Universidade do Porto</a> (master's internship), and deep reinforcement learning for edge-cloud systems at the <a href="https://bkcs.hust.edu.vn/">BKCS lab</a>.</p>
-</div>
-<div class="sig-actions">
-<a class="sig-btn sig-btn-solid" href="{{ '/research/' | relative_url }}">{% include icon.html name="flask" %} Research</a>
-<a class="sig-btn" href="{{ '/about/' | relative_url }}">{% include icon.html name="user" %} About me</a>
-<a class="sig-btn" href="{{ '/contact/' | relative_url }}">{% include icon.html name="envelope" %} Contact</a>
 </div>
 </div>
 </section>

@@ -175,6 +175,13 @@ body {
 // Profile card from the old sidebar, now the left side of the hero
 .sig-hero-card {
   .profile-card { margin: 0; }
+  .sig-actions {
+    justify-content: center;
+    gap: var(--space-2);
+    margin: var(--space-4) 0 0;
+  }
+  .sig-btn { padding: 0.45rem 0.85rem; font-size: 0.8125rem; }
+
   h1.profile-name {
     margin: var(--space-3) 0 var(--space-1);
     &::after { display: none; }
