@@ -2,7 +2,7 @@
 layout: default
 ---
 
-{% if page.title %}
+{% if page.title and page.permalink != "/404.html" %}
 <header class="sig-page-head">
   <h1 class="sig-page-title">{{ page.title }}</h1>
 </header>
