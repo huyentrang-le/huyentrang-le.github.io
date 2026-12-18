@@ -2,7 +2,6 @@
 title: "News"
 layout: page
 permalink: /allnews.html
-section: "07"
 lead: "Everything that happened, newest first."
 ---
 

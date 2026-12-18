@@ -2,7 +2,6 @@
 title: "Teaching"
 layout: page
 permalink: /teaching/
-section: "04"
 lead: "Courses I teach in computer networks."
 ---
 

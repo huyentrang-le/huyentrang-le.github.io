@@ -2,9 +2,8 @@
 layout: default
 ---
 
-{% if page.section %}
+{% if page.lead %}
 <header class="sig-page-head">
-  <p class="sig-label"><span>§ {{ page.section }}</span> {{ page.title }}</p>
   <h1 class="sig-page-title">{{ page.title }}</h1>
   {% if page.lead %}<p class="sig-page-lead">{{ page.lead }}</p>{% endif %}
 </header>

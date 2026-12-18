@@ -2,7 +2,6 @@
 title: "Team"
 layout: page
 permalink: /team/
-section: "09"
 lead: "People I work with."
 ---
 

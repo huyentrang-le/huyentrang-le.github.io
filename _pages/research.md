@@ -2,7 +2,6 @@
 title: "Research"
 layout: page
 permalink: /research/
-section: "02"
 lead: "Papers, posters and talks on provable timing and provable privacy."
 ---
 

@@ -32,7 +32,7 @@ permalink: /
 </section>
 
 <section class="sig-section" id="about" markdown="0">
-<p class="sig-label"><span>§ 01</span> About</p>
+<p class="sig-label">About</p>
 <h2 class="sig-title">Two kinds of proof, one research line</h2>
 <div class="sig-bento">
 <article class="sig-tile sig-tile-intro">
@@ -67,7 +67,7 @@ permalink: /
 </section>
 
 <section class="sig-section" id="research" markdown="0">
-<p class="sig-label"><span>§ 02</span> Research</p>
+<p class="sig-label">Research</p>
 <h2 class="sig-title">What I work on</h2>
 <div class="sig-areas">
 {% for area in site.data.research_areas %}
@@ -84,7 +84,7 @@ permalink: /
 {% assign featured = site.data.projects | where: "featured", true %}
 {% if featured.size > 0 %}
 <section class="sig-section" id="work" markdown="0">
-<p class="sig-label"><span>§ 03</span> Featured work</p>
+<p class="sig-label">Featured work</p>
 <h2 class="sig-title">Things I have built with my teams</h2>
 <div class="sig-work">
 {% for project in featured %}
@@ -108,7 +108,7 @@ permalink: /
 <section class="sig-section sig-split" markdown="0">
 {% if selected contains "pub-compact" %}
 <div>
-<p class="sig-label"><span>§ 04</span> Publications</p>
+<p class="sig-label">Publications</p>
 <h2 class="sig-title">Selected papers</h2>
 <div class="sig-panel pub-compact-list">
 {{ selected }}
@@ -117,7 +117,7 @@ permalink: /
 </div>
 {% endif %}
 <div>
-<p class="sig-label"><span>§ 05</span> News</p>
+<p class="sig-label">News</p>
 <h2 class="sig-title">Lately</h2>
 <ol class="sig-panel sig-news">
 {% for article in site.data.news limit:4 %}<li><span class="sig-year">{{ article.date }}</span><span>{{ article.headline }}</span></li>
@@ -127,7 +127,7 @@ permalink: /
 </section>
 
 <section class="sig-section" markdown="0">
-<p class="sig-label"><span>§ 06</span> Elsewhere</p>
+<p class="sig-label">Elsewhere</p>
 <div class="sig-links">
 <a class="sig-link tone-green" href="{{ '/teaching/' | relative_url }}">{% include icon.html name="graduation-cap" %}<span><strong>Teaching</strong>Network courses</span></a>
 <a class="sig-link tone-teal" href="{{ '/learning/' | relative_url }}">{% include icon.html name="notebook" %}<span><strong>Learning materials</strong>Lab notes, courses, certificates</span></a>

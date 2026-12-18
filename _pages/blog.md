@@ -2,7 +2,6 @@
 title: "Blog"
 layout: page
 permalink: /blog/
-section: "08"
 lead: "Notes and writing."
 ---
 

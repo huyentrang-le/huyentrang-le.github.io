@@ -1,5 +1,5 @@
 // =============================================================
-// Signature design: graph-paper background, § section labels,
+// Signature design: graph-paper background, small mono labels,
 // large serif titles and one tile style shared by every page.
 // =============================================================
 
@@ -26,29 +26,15 @@ body {
   background-attachment: fixed;
 }
 
-// ----- § labels and titles -----
+// ----- Labels and titles -----
 .sig-label {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.6rem;
   margin: 0 0 var(--space-2);
   font-family: var(--sig-mono);
   font-size: 0.75rem;
+  font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--text-muted);
-
-  span {
-    color: var(--accent);
-    font-weight: 600;
-  }
-
-  &::before {
-    content: "";
-    width: 1.5rem;
-    height: 1px;
-    background: var(--accent);
-  }
+  color: var(--accent);
 }
 
 .sig-title,
@@ -66,7 +52,7 @@ body {
 .sig-page-head {
   padding: var(--space-12) 0 var(--space-6);
   margin-bottom: var(--space-4);
-  border-bottom: 1px dashed var(--sig-tile-border);
+  border-bottom: 1px solid var(--sig-tile-border);
 
   .sig-page-title {
     font-size: clamp(2.25rem, 6vw, 3.5rem);
@@ -310,7 +296,7 @@ body {
 // ----- Home: sections -----
 .sig-section {
   padding: var(--space-12) 0;
-  border-top: 1px dashed var(--sig-tile-border);
+  border-top: 1px solid var(--sig-tile-border);
 }
 
 .sig-tile {
@@ -551,4 +537,16 @@ body {
 
 @media (prefers-reduced-motion: reduce) {
   .sig-dot { animation: none; }
+}
+
+// Footer credit line: normal case, small and quiet
+.footer-credit {
+  display: block;
+  margin-top: var(--space-2);
+  font-size: 0.75rem;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--text-muted);
+
+  a { text-transform: none; font-size: inherit; letter-spacing: 0; }
 }

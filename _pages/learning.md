@@ -2,7 +2,6 @@
 title: "Learning Materials"
 layout: page
 permalink: /learning/
-section: "05"
 lead: "Lab notes, course materials and certificates I keep along the way."
 ---
 
