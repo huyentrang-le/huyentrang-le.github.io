@@ -20,13 +20,14 @@
       <p>
         {% if site.links.google_scholar and site.links.google_scholar != "" %}<a href="{{ site.links.google_scholar }}">{% include icon.html name="google-scholar" %} Google Scholar</a><br>{% endif %}
         {% if site.links.researchgate and site.links.researchgate != "" %}<a href="{{ site.links.researchgate }}">{% include icon.html name="researchgate" %} ResearchGate</a><br>{% endif %}
-        <a href="https://github.com/sbryngelson/academic-website-template">{% include icon.html name="layout-template" %} Use this template!</a>
+        <a href="https://github.com/huyentrang-le/huyentrang-le.github.io">{% include icon.html name="layout-template" %} Use this template!</a>
       </p>
     </div>
   </div>
   <div class="footer-grid">
     <div class="footer-copyright" style="grid-column: 1 / -1;">
       &copy; {{ "now" | date: "%Y" }} {{ site.name | escape }}
+      <br>Design adapted and mixed from <a href="https://github.com/sbryngelson/academic-website-template">academic-website-template</a> by Spencer Bryngelson, <a href="https://github.com/HamidiMassinissa/hamidimassinissa.github.io">hamidimassinissa.github.io</a> by Massinissa Hamidi and the <a href="https://shadcnstudio.com/templates/zolt-portfolio-template-free">Zolt portfolio template</a> by shadcn/studio
     </div>
   </div>
 </footer>

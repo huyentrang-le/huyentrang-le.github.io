@@ -1,0 +1,42 @@
+// Phone layout, loaded last so it wins over the theme and animation styles.
+// ----- Phones: tighter cards and flat lists on Projects and Learning Materials -----
+@media (max-width: 575.98px) {
+  .section-card { padding: var(--space-4); }
+  .learn-group { padding: var(--space-4); }
+  .project-card .project-body { padding: var(--space-4); }
+  .project-section { margin: var(--space-6) 0 var(--space-8); }
+  .project-grid { gap: var(--space-4); }
+
+  .sec-title { font-size: 1.5rem; }
+
+  .page-tabs a { font-size: 0.8125rem; padding: 0.3rem 0.75rem; }
+
+  // Course lists: no bullet indent, one block per item, description on its own line
+  .teaching-list {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 0;
+
+    li {
+      padding: var(--space-3) 0;
+      border-top: 1px solid var(--border-soft, var(--border-color));
+      max-width: none;
+      &:first-child { border-top: 0; padding-top: var(--space-2); }
+    }
+
+    br { display: none; }
+    li > .text-muted { display: block; margin-top: var(--space-1); font-size: 0.875rem; }
+  }
+
+  .learn-items,
+  .learn-labs { grid-template-columns: 1fr; }
+  .learn-item { padding: var(--space-3); }
+  .learn-line { gap: var(--space-2); font-size: 0.875rem; }
+
+  .back-to-top {
+    width: 2.25rem;
+    height: 2.25rem;
+    right: var(--space-3);
+    bottom: var(--space-3);
+  }
+}
