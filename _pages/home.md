@@ -35,6 +35,9 @@ permalink: /
 </div>
 <div class="sig-hero-text">
 <h2 class="sig-intro-title">Introduction</h2>
+<ul class="sig-chips" aria-label="Research interests">
+{% for area in site.data.research_areas %}{% for label in area.chips %}<li><a class="tone-{{ area.tone | default: 'teal' }}" href="#area-{{ area.id }}" title="{{ area.name }}">{% include icon.html name=area.icon %}{{ label }}</a></li>{% endfor %}
+{% endfor %}</ul>
 <div class="sig-intro">
 <p>My research is on <strong>trustworthy networked systems</strong>: networks whose timing can be proven, and data infrastructures whose privacy can be proven.
 On the networking side, I use deterministic network calculus to certify worst-case latency in Time-Sensitive Networks.
@@ -49,10 +52,6 @@ I have worked on blockchain and zero-knowledge proofs for health and genomic dat
 <a class="sig-btn" href="{{ '/about/' | relative_url }}">{% include icon.html name="user" %} About me</a>
 <a class="sig-btn" href="{{ '/contact/' | relative_url }}">{% include icon.html name="envelope" %} Contact</a>
 </div>
-<p class="sig-label">Research interests</p>
-<ul class="sig-chips" aria-label="Research interests">
-{% for area in site.data.research_areas %}{% for label in area.chips %}<li><a class="tone-{{ area.tone | default: 'teal' }}" href="#area-{{ area.id }}" title="{{ area.name }}">{{ label }}</a></li>{% endfor %}
-{% endfor %}</ul>
 </div>
 </section>
 

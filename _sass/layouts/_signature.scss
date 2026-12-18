@@ -287,23 +287,27 @@ body {
   flex-wrap: wrap;
   gap: 0.4rem;
   list-style: none;
-  max-width: 36rem;
-  margin: 0 0 var(--space-6);
+  max-width: none;
+  margin: 0 0 var(--space-5);
   padding: 0;
 
   li { max-width: none; }
 
   a {
-    display: inline-block;
-    padding: 0.25rem 0.7rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.2rem 0.6rem;
     border-radius: var(--radius-full);
     border: 1px solid color-mix(in srgb, var(--tone, var(--accent)) 28%, transparent);
     background: color-mix(in srgb, var(--tone, var(--accent)) 9%, var(--bg-card));
     color: var(--tone, var(--accent));
-    font-size: 0.8125rem;
+    font-size: 0.75rem;
     font-weight: 600;
     text-decoration: none;
     white-space: nowrap;
+
+    .icon { width: 0.85rem; height: 0.85rem; flex: none; }
     transition: transform var(--transition-fast), background var(--transition-fast);
 
     &:hover { transform: translateY(-1px); background: color-mix(in srgb, var(--tone, var(--accent)) 16%, var(--bg-card)); }
