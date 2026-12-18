@@ -39,11 +39,11 @@
   tech: [Python, Privkit, NumPy, pandas, Matplotlib]
 
 - id: blockchain
-  chips: [Blockchain, Smart Contracts]
-  name: Blockchain for Health Data Records Privacy
+  chips: [Blockchain, Smart Contracts, ZKP]
+  name: Zero-Knowledge Proofs and Blockchain for Health Data Records Privacy
   tone: violet
-  icon: database
-  keywords: [Blockchain, Smart contracts, Decentralised storage, Health data records, Access control, Traceability]
+  icon: badge-check
+  keywords: [Zero-knowledge proofs, Blockchain, Smart contracts, Zero-knowledge smart contracts, Selective disclosure, Decentralised storage, Health data records, Access control, Traceability, Commitments, Nullifiers, Threshold proofs]
   method: >-
     Health data records come in many specifications: clinical electronic health records,
     genomic sequences and variants, and biomedical measurements, each with its own size,
@@ -54,21 +54,12 @@
     with access policies and audit trails in Move smart contracts and the encrypted
     records stored off-chain on Walrus, Sui's decentralised blob storage, referenced
     on-chain so that every access stays traceable.
-  tech: [Sui, Move, Walrus]
-
-- id: zkp
-  chips: [ZKP]
-  name: Zero-Knowledge Proofs
-  tone: rose
-  icon: badge-check
-  keywords: [Zero-knowledge proofs, Zero-knowledge smart contracts, Selective disclosure, Commitments, Nullifiers, Threshold proofs]
-  method: >-
     Zero-knowledge proofs let a party prove a statement about private data without
     revealing the data. I compare ZKP constructions for multi-party genomic data sharing,
     and use them for selective disclosure of health records (prove a clinical attribute,
     hide the rest), privacy-preserving aggregated biomedical analysis, and anonymous
     threshold reporting in SafeProof.
-  tech: [Sui, Move, JavaScript]
+  tech: [Sui, Move, Walrus, JavaScript]
 
 - id: tsn
   chips: [TSN, Deterministic Networking]
