@@ -49,7 +49,7 @@ On the data side, I build blockchain platforms with zero-knowledge proofs and de
 <p>I am a PhD candidate at <a href="https://www.cnam.fr/">Cnam</a> and <a href="https://www.ece.fr/">ECE Engineering School</a> in Paris (2026–2029), in the <a href="https://www.ece.fr/en/research-focuses-and-structuring">LyRIDS</a> and <a href="https://cedric.cnam.fr/">CEDRIC</a> laboratories.
 My thesis uses deterministic <a href="https://en.wikipedia.org/wiki/Network_calculus">network calculus</a> to keep worst-case latency guarantees certified while <a href="https://1.ieee802.org/tsn/">Time-Sensitive Networks</a> are reconfigured at runtime.</p>
 <p>Before my PhD, I completed an M2 in Computer Networks at <a href="https://www.univ-evry.fr/">Université d'Évry Paris-Saclay</a> and an engineering degree in Computer Science at <a href="https://hust.edu.vn/">HUST</a>.
-I have worked on zero-knowledge proofs for health data on blockchain networks at <a href="https://www.ibisc.univ-evry.fr/">IBISC</a>, differential privacy for GPS data obfuscation at the <a href="https://www.up.pt/feup/en/">Universidade do Porto</a> (master's internship), and deep reinforcement learning for edge-cloud routing optimization at the <a href="https://bkcs.hust.edu.vn/">BKCS lab</a>.</p>
+I have worked on zero-knowledge proofs for health data on blockchain networks at <a href="https://www.ibisc.univ-evry.fr/">IBISC</a>, differential privacy for GPS data obfuscation at the <a href="https://www.up.pt/feup/en/">Universidade do Porto</a> (master's internship), and deep reinforcement learning for edge-cloud routing optimization, further extended for SDN application at the <a href="https://bkcs.hust.edu.vn/">BKCS lab</a>.</p>
 </div>
 </div>
 </section>
