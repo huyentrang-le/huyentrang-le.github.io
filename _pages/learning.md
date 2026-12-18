@@ -2,9 +2,9 @@
 title: "Learning Materials"
 layout: page
 permalink: /learning/
+section: "05"
+lead: "Lab notes, course materials and certificates I keep along the way."
 ---
-
-# Learning Materials
 
 <nav class="page-tabs" aria-label="Categories" markdown="0">
 {% for cat in site.data.learning %}

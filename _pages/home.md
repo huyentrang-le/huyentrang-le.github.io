@@ -1,48 +1,137 @@
 ---
 title: "Home"
-layout: homelay
+layout: signature
 permalink: /
 ---
-
-<section class="hero-panel" markdown="0">
-<p class="hero-eyebrow">Trustworthy networked systems</p>
-<h1 class="home-hero">{{ site.name }}</h1>
-<p class="home-hero-sub">{{ site.title }}<br><span class="profile-team">{{ site.data.pi[0].lab_line | default: site.institution }}</span></p>
-<div class="chip-container">
-{% for area in site.data.research_areas %}{% for label in area.chips %}<a href="#area-{{ area.id }}" class="chip" title="{{ area.name }}">{{ label }}</a>{% endfor %}
-{% endfor %}</div>
+{% assign pi = site.data.pi[0] %}
+<section class="sig-hero" markdown="0">
+<div class="sig-hero-text">
+<p class="sig-status"><span class="sig-dot" aria-hidden="true"></span>PhD candidate, Cnam and ECE Paris, 2026–2029</p>
+<p class="sig-hello">Hello, I'm</p>
+<h1 class="sig-name">Huyen-Trang Le</h1>
+<p class="sig-role">I build networked systems whose <em class="sig-mark tone-teal">timing</em> and <em class="sig-mark tone-violet">privacy</em> can be proven.</p>
+<p class="sig-lab">{{ pi.lab_line | default: site.institution }}</p>
+<div class="sig-actions">
+<a class="sig-btn sig-btn-solid" href="{{ '/research/' | relative_url }}">{% include icon.html name="flask" %} Research</a>
+<a class="sig-btn" href="{{ '/about/' | relative_url }}">{% include icon.html name="user" %} About me</a>
+<a class="sig-btn" href="{{ '/contact/' | relative_url }}">{% include icon.html name="envelope" %} Contact</a>
+</div>
+<div class="sig-social">
+{% if site.links.google_scholar and site.links.google_scholar != "" %}<a href="{{ site.links.google_scholar }}" class="icon-link brand-scholar" title="Google Scholar" aria-label="Google Scholar">{% include icon.html name="google-scholar" %}</a>{% endif %}
+{% if site.links.orcid and site.links.orcid != "" %}<a href="{{ site.links.orcid }}" class="icon-link brand-orcid" title="ORCID" aria-label="ORCID">{% include icon.html name="orcid" %}</a>{% endif %}
+{% if site.links.github and site.links.github != "" %}<a href="{{ site.links.github }}" class="icon-link brand-github" title="GitHub" aria-label="GitHub">{% include icon.html name="github" %}</a>{% endif %}
+{% if site.links.linkedin and site.links.linkedin != "" %}<a href="{{ site.links.linkedin }}" class="icon-link brand-linkedin" title="LinkedIn" aria-label="LinkedIn">{% include icon.html name="linkedin" %}</a>{% endif %}
+{% if site.email %}<a href="mailto:{{ site.email }}" class="icon-link brand-email" title="Email" aria-label="Email">{% include icon.html name="envelope" %}</a>{% endif %}
+</div>
+</div>
+<div class="sig-portrait">
+<img src="{{ site.photo | prepend: '/images/' | relative_url }}?v={{ site.time | date: '%s' }}" alt="{{ site.name }}" width="330" height="330" fetchpriority="high">
+<p class="sig-proof sig-proof-a tone-teal"><span class="sig-proof-k">Network calculus</span>Provable worst-case bound</p>
+<p class="sig-proof sig-proof-b tone-violet"><span class="sig-proof-k">Zero-knowledge</span>Verified, nothing revealed</p>
+</div>
 </section>
 
-My research is on **trustworthy networked systems**: networks whose timing can be proven, and data infrastructures whose privacy can be proven.
-On the networking side, I use deterministic network calculus to certify worst-case latency in Time-Sensitive Networks.
-On the data side, I build blockchain platforms with zero-knowledge proofs and decentralised storage so that health data records of different specifications, from clinical EHRs to genomic data, can be shared, audited and analysed without exposing patients.
-
-I am a PhD candidate at [Cnam](https://www.cnam.fr/) and [ECE Engineering School](https://www.ece.fr/) in Paris (2026–2029), in the [LyRIDS](https://www.ece.fr/en/research-focuses-and-structuring) and [CEDRIC](https://cedric.cnam.fr/) laboratories.
-My thesis uses deterministic [network calculus](https://en.wikipedia.org/wiki/Network_calculus) to keep worst-case latency guarantees certified while [Time-Sensitive Networks](https://1.ieee802.org/tsn/) are reconfigured at runtime.
-
-Before my PhD, I completed an M2 in Computer Networks at [Université d'Évry Paris-Saclay](https://www.univ-evry.fr/) and an engineering degree in Computer Science at [HUST](https://hust.edu.vn/), Hanoi.
-I have worked on blockchain and zero-knowledge proofs for health and genomic data at [IBISC](https://www.ibisc.univ-evry.fr/), differential privacy for location data at the [Universidade do Porto](https://www.up.pt/feup/en/) (master's internship), and deep reinforcement learning for edge-cloud systems at the [BKCS lab](https://bkcs.hust.edu.vn/).
-
-<div class="section-card home-card" markdown="0">
-{% include card-head.html title="Research areas" icon="flask" tone="teal" url="/research/" %}
-<ul class="area-list">
-{% for area in site.data.research_areas %}
-<li id="area-{{ area.id }}" class="tone-{{ area.tone | default: 'teal' }}">
-<h3 class="area-name">{% include icon.html name=area.icon class="home-list-icon" %}{{ area.name }}</h3>
-{% if area.keywords %}<div class="topic-keywords">{% for k in area.keywords %}<span>{{ k }}</span>{% endfor %}</div>{% endif %}
-<p class="area-method">{{ area.method }}</p>
-{% if area.tech %}<p class="area-tech"><strong>Technologies:</strong> {{ area.tech | join: ", " }}</p>{% endif %}
-</li>
-{% endfor %}
-</ul>
+<section class="sig-section" id="about" markdown="0">
+<p class="sig-label"><span>§ 01</span> About</p>
+<h2 class="sig-title">Two kinds of proof, one research line</h2>
+<div class="sig-bento">
+<article class="sig-tile sig-tile-intro">
+<p>My research is on <strong>trustworthy networked systems</strong>: networks whose timing can be proven, and data infrastructures whose privacy can be proven.</p>
+<p>On the networking side, I use deterministic <a href="https://en.wikipedia.org/wiki/Network_calculus" target="_blank" rel="noopener">network calculus</a> to certify worst-case latency in <a href="https://1.ieee802.org/tsn/" target="_blank" rel="noopener">Time-Sensitive Networks</a>. On the data side, I build blockchain platforms with zero-knowledge proofs and decentralised storage, so that health data records, from clinical EHRs to genomic data, can be shared, audited and analysed without exposing patients.</p>
+<a class="sig-more" href="{{ '/about/' | relative_url }}">More about me {% include icon.html name="arrow-up" class="sig-arrow" %}</a>
+</article>
+<article class="sig-tile sig-tile-now tone-teal">
+<p class="sig-tile-k">{% include icon.html name="graduation-cap" %} Now</p>
+<h3>{{ pi.phd.title }}</h3>
+<p class="sig-tile-meta">{{ pi.phd.institutions }}</p>
+<p class="sig-tile-meta">Since {{ pi.phd.start }}</p>
+</article>
+<article class="sig-tile sig-tile-path tone-amber">
+<p class="sig-tile-k">{% include icon.html name="map-pin" %} Path</p>
+<ol class="sig-path">
+{% for e in pi.educationshort %}{% assign parts = e | split: ") " %}<li><span class="sig-year">{{ parts[0] | remove: "(" }}</span><span>{{ parts[1] }}</span></li>
+{% endfor %}</ol>
+</article>
+<article class="sig-tile sig-tile-award tone-rose">
+<p class="sig-tile-k">{% include icon.html name="trophy" %} Recognition</p>
+<ul class="sig-awards">
+{% for award in site.data.awards limit:3 %}<li>{% if award.url %}<a href="{{ award.url }}" target="_blank" rel="noopener">{{ award.name }}</a>{% else %}{{ award.name }}{% endif %}</li>
+{% endfor %}</ul>
+</article>
+{% assign ece = site.data.locations | first %}
+<article class="sig-tile sig-tile-map tone-violet">
+<p class="sig-tile-k">{% include icon.html name="building" %} Based in Paris</p>
+{% if ece.minimap %}{% include {{ ece.minimap }} lat=ece.lat lon=ece.lon %}{% endif %}
+</article>
 </div>
+</section>
+
+<section class="sig-section" id="research" markdown="0">
+<p class="sig-label"><span>§ 02</span> Research</p>
+<h2 class="sig-title">What I work on</h2>
+<div class="sig-areas">
+{% for area in site.data.research_areas %}
+<a class="sig-area tone-{{ area.tone | default: 'teal' }}" id="area-{{ area.id }}" href="{{ '/research/' | relative_url }}">
+<span class="icon-badge tone-{{ area.tone | default: 'teal' }}">{% include icon.html name=area.icon %}</span>
+<h3>{{ area.name }}</h3>
+{% if area.keywords %}<span class="sig-kw">{% for k in area.keywords limit:3 %}<span>{{ k }}</span>{% endfor %}</span>{% endif %}
+{% if area.tech %}<span class="sig-tech">{{ area.tech | join: ", " }}</span>{% endif %}
+</a>
+{% endfor %}
+</div>
+</section>
+
+{% assign featured = site.data.projects | where: "featured", true %}
+{% if featured.size > 0 %}
+<section class="sig-section" id="work" markdown="0">
+<p class="sig-label"><span>§ 03</span> Featured work</p>
+<h2 class="sig-title">Things I have built with my teams</h2>
+<div class="sig-work">
+{% for project in featured %}
+{% assign cat = site.data.project_categories | where: "id", project.category | first %}
+{% assign img_src = project.image %}{% if img_src %}{% unless img_src contains "://" %}{% assign img_src = img_src | prepend: "/" | relative_url %}{% endunless %}{% endif %}
+<a class="sig-card tone-{{ cat.tone | default: 'teal' }}" href="{{ '/projects/#' | append: project.category | relative_url }}">
+<span class="sig-card-img{% if project.image_style == 'diagram' %} is-diagram{% endif %}">{% if img_src %}<img src="{{ img_src }}" alt="" loading="lazy">{% else %}{% include icon.html name=cat.icon %}{% endif %}</span>
+<span class="sig-card-body">
+<span class="sig-card-meta">{{ project.kicker | default: cat.title }}{% if project.year %}, {{ project.year }}{% endif %}</span>
+<h3>{{ project.short | default: project.name }}</h3>
+<span class="sig-card-text">{{ project.summary }}</span>
+</span>
+</a>
+{% endfor %}
+</div>
+<a class="sig-more" href="{{ '/projects/' | relative_url }}">All projects {% include icon.html name="arrow-up" class="sig-arrow" %}</a>
+</section>
+{% endif %}
 
 {% capture selected %}{% bibliography --query @*[selected=true] --template bibcompact %}{% endcapture %}
+<section class="sig-section sig-split" markdown="0">
 {% if selected contains "pub-compact" %}
-<div class="section-card home-card" markdown="0">
-{% include card-head.html title="Selected publications" icon="book-open" tone="blue" url="/research/#publications" %}
-<div class="pub-compact-list">
+<div>
+<p class="sig-label"><span>§ 04</span> Publications</p>
+<h2 class="sig-title">Selected papers</h2>
+<div class="sig-panel pub-compact-list">
 {{ selected }}
 </div>
+<a class="sig-more" href="{{ '/research/#publications' | relative_url }}">All publications {% include icon.html name="arrow-up" class="sig-arrow" %}</a>
 </div>
 {% endif %}
+<div>
+<p class="sig-label"><span>§ 05</span> News</p>
+<h2 class="sig-title">Lately</h2>
+<ol class="sig-panel sig-news">
+{% for article in site.data.news limit:4 %}<li><span class="sig-year">{{ article.date }}</span><span>{{ article.headline }}</span></li>
+{% endfor %}</ol>
+<a class="sig-more" href="{{ '/allnews.html' | relative_url }}">All news {% include icon.html name="arrow-up" class="sig-arrow" %}</a>
+</div>
+</section>
+
+<section class="sig-section" markdown="0">
+<p class="sig-label"><span>§ 06</span> Elsewhere</p>
+<div class="sig-links">
+<a class="sig-link tone-green" href="{{ '/teaching/' | relative_url }}">{% include icon.html name="graduation-cap" %}<span><strong>Teaching</strong>Network courses</span></a>
+<a class="sig-link tone-teal" href="{{ '/learning/' | relative_url }}">{% include icon.html name="notebook" %}<span><strong>Learning materials</strong>Lab notes, courses, certificates</span></a>
+<a class="sig-link tone-amber" href="{{ '/about/' | relative_url }}">{% include icon.html name="trophy" %}<span><strong>Awards and press</strong>Recognition and interviews</span></a>
+<a class="sig-link tone-violet" href="{{ '/contact/' | relative_url }}">{% include icon.html name="map-pin" %}<span><strong>Contact</strong>ECE and Cnam, Paris</span></a>
+</div>
+</section>

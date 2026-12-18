@@ -1,0 +1,554 @@
+// =============================================================
+// Signature design: graph-paper background, § section labels,
+// large serif titles and one tile style shared by every page.
+// =============================================================
+
+:root {
+  --sig-dot: color-mix(in srgb, var(--text-primary) 13%, transparent);
+  --sig-tile-bg: color-mix(in srgb, var(--bg-card) 86%, transparent);
+  --sig-tile-border: color-mix(in srgb, var(--text-primary) 10%, transparent);
+  --sig-radius: 1.25rem;
+  --sig-mono: 'JetBrains Mono', 'Fira Code', ui-monospace, monospace;
+  --sig-serif: 'Source Serif 4', Georgia, serif;
+}
+
+[data-bs-theme="dark"] {
+  --sig-dot: color-mix(in srgb, var(--text-primary) 10%, transparent);
+  --sig-tile-bg: color-mix(in srgb, var(--bg-card) 80%, transparent);
+  --sig-tile-border: color-mix(in srgb, var(--text-primary) 12%, transparent);
+}
+
+// ----- Graph-paper background on every page -----
+body {
+  background-color: var(--bg-primary);
+  background-image: radial-gradient(var(--sig-dot) 1px, transparent 1.2px);
+  background-size: 22px 22px;
+  background-attachment: fixed;
+}
+
+// ----- § labels and titles -----
+.sig-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0 0 var(--space-2);
+  font-family: var(--sig-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+
+  span {
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  &::before {
+    content: "";
+    width: 1.5rem;
+    height: 1px;
+    background: var(--accent);
+  }
+}
+
+.sig-title,
+.sig-page-title {
+  font-family: var(--sig-serif);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  margin: 0 0 var(--space-6);
+  &::after { display: none !important; }
+}
+
+.sig-title { font-size: clamp(1.6rem, 3.2vw, 2.25rem); line-height: 1.15; }
+
+.sig-page-head {
+  padding: var(--space-12) 0 var(--space-6);
+  margin-bottom: var(--space-4);
+  border-bottom: 1px dashed var(--sig-tile-border);
+
+  .sig-page-title {
+    font-size: clamp(2.25rem, 6vw, 3.5rem);
+    line-height: 1.05;
+    margin-bottom: var(--space-3);
+  }
+
+  .sig-page-lead {
+    max-width: 40rem;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    color: var(--text-secondary);
+    margin: 0;
+  }
+}
+
+// ----- One tile style for every card on the site -----
+.section-card,
+.project-card,
+.learn-group,
+.research-card,
+.team-card,
+.contact-card,
+.card-academic,
+.sig-tile,
+.sig-panel {
+  background-color: var(--sig-tile-bg);
+  border: 1px solid var(--sig-tile-border);
+  border-radius: var(--sig-radius);
+  box-shadow: none;
+  backdrop-filter: blur(2px);
+}
+
+.project-card,
+.learn-group { border-top-width: 1px; border-left-width: 1px; }
+
+.project-card:hover,
+.research-card:hover,
+.team-card:hover {
+  box-shadow: 0 10px 30px -12px color-mix(in srgb, var(--tone, var(--accent)) 35%, transparent);
+  border-color: color-mix(in srgb, var(--tone, var(--accent)) 35%, transparent);
+}
+
+// Section headings inside pages get the same mono kicker feel
+.sec-title {
+  font-family: var(--sig-serif);
+  letter-spacing: -0.015em;
+}
+
+// Category tabs as quiet pills
+.page-tabs a {
+  background: var(--sig-tile-bg);
+  border-color: var(--sig-tile-border);
+  box-shadow: none;
+}
+
+// ----- Buttons and small pieces -----
+.sig-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.55rem 1.05rem;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--sig-tile-border);
+  background: var(--sig-tile-bg);
+  color: var(--text-primary);
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: transform var(--transition-fast), border-color var(--transition-fast), background var(--transition-fast);
+
+  &:hover {
+    color: var(--text-primary);
+    border-color: var(--accent);
+    transform: translateY(-1px);
+  }
+}
+
+.sig-btn-solid {
+  background: var(--text-primary);
+  border-color: var(--text-primary);
+  color: var(--bg-primary);
+
+  &:hover { color: var(--bg-primary); background: var(--accent); border-color: var(--accent); }
+}
+
+.sig-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: var(--space-4);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+
+  .sig-arrow { transform: rotate(45deg); transition: transform var(--transition-fast); }
+  &:hover .sig-arrow { transform: rotate(45deg) translateY(-2px); }
+}
+
+.sig-year {
+  font-family: var(--sig-mono);
+  font-size: 0.75rem;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+// ----- Home: hero -----
+.sig { padding-bottom: var(--space-8); }
+
+.sig-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-12);
+  padding: var(--space-16) 0 var(--space-12);
+}
+
+.sig-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0 0 var(--space-6);
+  padding: 0.3rem 0.85rem 0.3rem 0.6rem;
+  border: 1px solid var(--sig-tile-border);
+  border-radius: var(--radius-full);
+  background: var(--sig-tile-bg);
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+}
+
+.sig-dot {
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background: #22a06b;
+  box-shadow: 0 0 0 0 rgba(34, 160, 107, 0.45);
+  animation: sig-pulse 2.4s ease-out infinite;
+}
+
+@keyframes sig-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(34, 160, 107, 0.45); }
+  70% { box-shadow: 0 0 0 8px rgba(34, 160, 107, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(34, 160, 107, 0); }
+}
+
+.sig-hello {
+  margin: 0;
+  font-family: var(--sig-serif);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  color: var(--text-muted);
+}
+
+.sig-name {
+  margin: 0 0 var(--space-4);
+  font-family: var(--sig-serif);
+  font-size: clamp(2.75rem, 7vw, 4.75rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.035em;
+  color: var(--text-primary);
+  &::after { display: none !important; }
+}
+
+.sig-role {
+  max-width: 34rem;
+  margin: 0 0 var(--space-3);
+  font-size: clamp(1.125rem, 2vw, 1.35rem);
+  line-height: 1.45;
+  color: var(--text-primary);
+}
+
+.sig-mark {
+  font-style: normal;
+  font-weight: 600;
+  color: var(--tone, var(--accent));
+  background: linear-gradient(transparent 62%, color-mix(in srgb, var(--tone, var(--accent)) 20%, transparent) 62%);
+  padding: 0 0.1em;
+}
+
+.sig-lab {
+  margin: 0 0 var(--space-6);
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.sig-actions { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-4); }
+
+.sig-social {
+  display: flex;
+  gap: var(--space-1);
+  .icon-link { font-size: 1.1rem; }
+}
+
+.sig-portrait {
+  position: relative;
+  justify-self: center;
+  width: min(100%, 340px);
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 2rem;
+    border: 1px solid var(--sig-tile-border);
+    box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.35);
+    transform: rotate(-2deg);
+  }
+}
+
+.sig-proof {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  margin: 0;
+  padding: 0.55rem 0.85rem;
+  border: 1px solid var(--sig-tile-border);
+  border-left: 3px solid var(--tone, var(--accent));
+  border-radius: 0.75rem;
+  background: var(--bg-card);
+  box-shadow: var(--shadow-md);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+
+.sig-proof-k {
+  font-family: var(--sig-mono);
+  font-size: 0.6875rem;
+  font-weight: 400;
+  color: var(--tone, var(--accent));
+}
+
+.sig-proof-a { left: -2.5rem; bottom: 1.75rem; }
+.sig-proof-b { right: -1.75rem; top: 1.5rem; }
+
+// ----- Home: sections -----
+.sig-section {
+  padding: var(--space-12) 0;
+  border-top: 1px dashed var(--sig-tile-border);
+}
+
+.sig-tile {
+  padding: var(--space-6);
+
+  h3 {
+    font-family: var(--sig-serif);
+    font-size: 1.15rem;
+    line-height: 1.3;
+    margin: 0 0 var(--space-2);
+    &::after { display: none; }
+  }
+
+  p { max-width: none; }
+}
+
+.sig-tile-k {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0 0 var(--space-3);
+  font-family: var(--sig-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--tone, var(--accent));
+}
+
+.sig-tile-meta { margin: 0 0 0.2rem; font-size: 0.875rem; color: var(--text-secondary); }
+
+.sig-bento {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.sig-tile-intro { grid-column: span 4; grid-row: span 2; font-size: 1rem; line-height: 1.7; color: var(--text-secondary); }
+.sig-tile-now   { grid-column: span 2; }
+.sig-tile-path  { grid-column: span 2; }
+.sig-tile-award { grid-column: span 3; }
+.sig-tile-map   { grid-column: span 3; .minimap { margin-top: 0; } }
+
+.sig-path,
+.sig-awards {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: var(--space-2);
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+
+  li { display: flex; gap: var(--space-3); max-width: none; }
+}
+
+.sig-awards li {
+  padding-left: var(--space-3);
+  border-left: 2px solid color-mix(in srgb, var(--tone, var(--accent)) 45%, transparent);
+}
+
+// Research areas
+.sig-areas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: var(--space-4);
+}
+
+.sig-area {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-6);
+  border: 1px solid var(--sig-tile-border);
+  border-radius: var(--sig-radius);
+  background: var(--sig-tile-bg);
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: transform var(--transition-slow), border-color var(--transition-base), box-shadow var(--transition-slow);
+
+  &:hover {
+    color: var(--text-primary);
+    transform: translateY(-3px);
+    border-color: color-mix(in srgb, var(--tone) 40%, transparent);
+    box-shadow: 0 12px 30px -16px color-mix(in srgb, var(--tone) 50%, transparent);
+  }
+
+  h3 {
+    font-family: var(--sig-serif);
+    font-size: 1.1rem;
+    line-height: 1.3;
+    margin: var(--space-2) 0 0;
+    &::after { display: none; }
+  }
+}
+
+.sig-kw {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+
+  span {
+    font-size: 0.6875rem;
+    font-weight: 600;
+    padding: 0.1rem 0.5rem;
+    border-radius: var(--radius-full);
+    color: var(--tone);
+    background: color-mix(in srgb, var(--tone) 11%, transparent);
+  }
+}
+
+.sig-tech { margin-top: auto; font-family: var(--sig-mono); font-size: 0.6875rem; color: var(--text-muted); }
+
+// Featured work
+.sig-work {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--space-4);
+}
+
+.sig-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--sig-tile-border);
+  border-radius: var(--sig-radius);
+  background: var(--sig-tile-bg);
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: transform var(--transition-slow), box-shadow var(--transition-slow);
+
+  &:hover {
+    color: var(--text-primary);
+    transform: translateY(-4px);
+    box-shadow: 0 18px 40px -20px color-mix(in srgb, var(--tone) 55%, transparent);
+    img { transform: scale(1.04); }
+  }
+
+  h3 {
+    font-family: var(--sig-serif);
+    font-size: 1.15rem;
+    margin: 0.25rem 0;
+    &::after { display: none; }
+  }
+}
+
+.sig-card-img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: color-mix(in srgb, var(--tone) 10%, var(--bg-secondary));
+  color: var(--tone);
+  font-size: 2.25rem;
+
+  img { width: 100%; height: 100%; object-fit: cover; transition: transform var(--transition-slow); }
+  &.is-diagram img { object-fit: contain; padding: var(--space-4); background: #fff; }
+}
+
+.sig-card-body { display: flex; flex-direction: column; padding: var(--space-4) var(--space-6) var(--space-6); }
+.sig-card-meta { font-family: var(--sig-mono); font-size: 0.6875rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--tone); }
+.sig-card-text { font-size: 0.875rem; line-height: 1.6; color: var(--text-secondary); }
+
+// Publications and news side by side
+.sig-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: var(--space-8);
+}
+
+.sig-panel { padding: var(--space-4) var(--space-6); }
+
+.sig-news {
+  list-style: none;
+  margin: 0;
+  display: grid;
+  gap: var(--space-4);
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+
+  li { display: grid; gap: 0.15rem; max-width: none; }
+}
+
+// Elsewhere links
+.sig-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: var(--space-3);
+}
+
+.sig-link {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border: 1px solid var(--sig-tile-border);
+  border-radius: var(--sig-radius);
+  background: var(--sig-tile-bg);
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: 0.8125rem;
+
+  > .icon { font-size: 1.35rem; color: var(--tone); flex-shrink: 0; }
+  span { display: flex; flex-direction: column; }
+  strong { color: var(--text-primary); font-size: 0.9375rem; }
+
+  &:hover { color: var(--text-secondary); border-color: color-mix(in srgb, var(--tone) 40%, transparent); }
+}
+
+// ----- Tablets and phones -----
+@media (max-width: 900px) {
+  .sig-hero { grid-template-columns: 1fr; gap: var(--space-10); padding-top: var(--space-10); }
+  .sig-portrait { order: -1; width: min(70%, 260px); }
+  .sig-proof-a { left: -1.5rem; }
+  .sig-proof-b { right: -1.5rem; }
+  .sig-bento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sig-tile-intro { grid-column: 1 / -1; grid-row: auto; }
+  .sig-tile-now, .sig-tile-path { grid-column: span 1; }
+  .sig-tile-award, .sig-tile-map { grid-column: 1 / -1; }
+  .sig-split { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 575.98px) {
+  .sig-hero { padding: var(--space-8) 0 var(--space-8); }
+  .sig-portrait { width: min(62%, 220px); }
+  .sig-proof { font-size: 0.75rem; padding: 0.4rem 0.6rem; }
+  .sig-proof-a { left: -2.25rem; bottom: 0.75rem; }
+  .sig-proof-b { right: -2.25rem; top: 0.5rem; }
+  .sig-bento { grid-template-columns: 1fr; }
+  .sig-tile-now, .sig-tile-path { grid-column: 1 / -1; }
+  .sig-tile { padding: var(--space-4); }
+  .sig-section { padding: var(--space-8) 0; }
+  .sig-page-head { padding: var(--space-8) 0 var(--space-4); }
+  .sig-areas, .sig-work, .sig-links { grid-template-columns: 1fr; }
+  .sig-panel { padding: var(--space-3) var(--space-4); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sig-dot { animation: none; }
+}

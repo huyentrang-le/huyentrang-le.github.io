@@ -2,9 +2,9 @@
 title: "Blog"
 layout: page
 permalink: /blog/
+section: "08"
+lead: "Notes and writing."
 ---
-
-# Blog
 
 {% if site.posts.size > 0 %}
 <div class="section-card" markdown="0">

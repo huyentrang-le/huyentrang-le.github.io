@@ -2,9 +2,9 @@
 title: "Teaching"
 layout: page
 permalink: /teaching/
+section: "04"
+lead: "Courses I teach in computer networks."
 ---
-
-# Teaching
 
 {% if site.data.teaching and site.data.teaching.size > 0 %}
 <div class="project-grid balanced-grid max-2" markdown="0">
