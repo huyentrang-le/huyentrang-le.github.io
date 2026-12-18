@@ -2,7 +2,6 @@
 title: "Teaching"
 layout: page
 permalink: /teaching/
-lead: "Courses I teach in computer networks."
 ---
 
 {% if site.data.teaching and site.data.teaching.size > 0 %}

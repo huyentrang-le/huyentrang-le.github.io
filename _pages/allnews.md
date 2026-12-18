@@ -2,7 +2,6 @@
 title: "News"
 layout: page
 permalink: /allnews.html
-lead: "Everything that happened, newest first."
 ---
 
 <div class="section-card" markdown="0">

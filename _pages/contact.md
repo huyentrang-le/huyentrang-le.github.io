@@ -2,7 +2,6 @@
 title: "Contact"
 layout: page
 permalink: /contact/
-lead: "Where to find me in Paris, and how to reach me."
 ---
 
 <div class="contact-grid" markdown="0">

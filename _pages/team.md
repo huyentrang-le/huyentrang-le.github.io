@@ -2,7 +2,6 @@
 title: "Team"
 layout: page
 permalink: /team/
-lead: "People I work with."
 ---
 
 **We are looking for new team members!**

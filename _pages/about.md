@@ -2,7 +2,6 @@
 title: "About"
 layout: page
 permalink: /about/
-lead: "Background, education, the PhD and the recognition along the way."
 ---
 
 <div class="section-card">

@@ -2,7 +2,6 @@
 title: "Projects"
 layout: page
 permalink: /projects/
-lead: "Hackathons, research prototypes and community work, built with my teams."
 ---
 
 {% assign cats = site.data.project_categories %}

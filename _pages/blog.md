@@ -2,7 +2,6 @@
 title: "Blog"
 layout: page
 permalink: /blog/
-lead: "Notes and writing."
 ---
 
 {% if site.posts.size > 0 %}
