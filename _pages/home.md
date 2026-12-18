@@ -108,9 +108,11 @@ I have worked on blockchain and zero-knowledge proofs for health and genomic dat
 
 <section class="sig-section" id="news" markdown="0">
 <div class="sig-head"><div><p class="sig-label">Updates</p>
-<h2 class="sig-title">News</h2></div>
-<a class="sig-more" href="{{ '/allnews.html' | relative_url }}">All news {% include icon.html name="arrow-up" class="sig-arrow" %}</a></div>
+<h2 class="sig-title">News and recognition</h2></div></div>
+<div class="sig-pair">
 <div class="section-card home-card sig-panel">
+<div class="card-head"><h3 class="sec-title"><span class="icon-badge tone-rose">{% include icon.html name="newspaper" %}</span>News</h3><a class="view-more" href="{{ '/allnews.html' | relative_url }}">All news &rarr;</a></div>
+
 <div class="news-timeline">
 {% for article in site.data.news limit:3 %}
 <div class="news-item">
@@ -119,32 +121,21 @@ I have worked on blockchain and zero-knowledge proofs for health and genomic dat
 </div>
 {% endfor %}
 </div></div>
-</section>
-{% if site.data.research_topics %}
-<section class="sig-section" id="topics" markdown="0">
-<div class="sig-head"><div><p class="sig-label">Research</p>
-<h2 class="sig-title">Research topics</h2></div>
-<a class="sig-more" href="{{ '/research/' | relative_url }}">View more {% include icon.html name="arrow-up" class="sig-arrow" %}</a></div>
-<div class="section-card home-card sig-panel">
-<ul class="home-list">
-{% for topic in site.data.research_topics limit:3 %}
-<li><a href="{{ '/research/' | relative_url }}" class="home-list-title">{{ topic.title }}</a><span class="home-list-meta">{{ topic.summary }}</span></li>
-{% endfor %}
-</ul></div>
-</section>{% endif %}
-
 {% if site.data.awards %}
-<section class="sig-section" id="recognition" markdown="0">
-<div class="sig-head"><div><p class="sig-label">Recognition</p>
-<h2 class="sig-title">Awards and recognition</h2></div>
-<a class="sig-more" href="{{ '/about/' | relative_url }}">View more {% include icon.html name="arrow-up" class="sig-arrow" %}</a></div>
 <div class="section-card home-card sig-panel">
+<div class="card-head"><h3 class="sec-title"><span class="icon-badge tone-amber">{% include icon.html name="trophy" %}</span>Awards and recognition</h3><a class="view-more" href="{{ '/about/' | relative_url }}">View more &rarr;</a></div>
+
 <ul class="award-list">
 {% for award in site.data.awards limit:4 %}
 <li>{% if award.url %}<a href="{{ award.url }}" target="_blank" rel="noopener">{{ award.name }}</a>{% include link-icon.html url=award.url %}{% else %}{{ award.name }}{% endif %}</li>
 {% endfor %}
 </ul></div>
-</section>{% endif %}
+{% endif %}
+</div>
+</section>
+
+
+
 
 <section class="sig-section" id="teaching" markdown="0">
 <div class="sig-head"><div><p class="sig-label">Courses</p>

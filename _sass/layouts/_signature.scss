@@ -508,18 +508,22 @@ body {
 }
 
 // Featured work
-// Featured work stays on one line: extra cards scroll sideways instead of wrapping
+// Featured work: two cards per line
 .sig-work {
   display: grid;
-  grid-auto-flow: column;
-  grid-auto-columns: minmax(220px, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--space-4);
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  padding-bottom: var(--space-2);
-  scrollbar-width: thin;
+}
 
-  > * { scroll-snap-align: start; }
+// Two panels side by side (news and recognition)
+.sig-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+  align-items: start;
+
+  .section-card { margin: 0; }
+  .card-head .sec-title { font-size: 1.1rem; margin: 0; &::after { display: none; } }
 }
 
 // An odd last research tile takes the full width, so the grid never leaves a gap
@@ -677,7 +681,7 @@ body {
   .sig-section { padding: var(--space-8) 0; }
   .sig-page-head { padding: var(--space-8) 0 var(--space-4); }
   .sig-areas, .sig-links, .sig-boxes, .sig-contact { grid-template-columns: 1fr; }
-  .sig-work { grid-auto-columns: 85%; }
+  .sig-work, .sig-pair { grid-template-columns: 1fr; }
   .sig-boxes .section-card { padding: var(--space-4); }
   .sig-head { flex-direction: column; align-items: flex-start; gap: var(--space-2); }
   .sig-head .sig-more { padding-bottom: 0; }
