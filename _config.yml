@@ -50,6 +50,8 @@ nav_pages:
   - name: about
   - name: research
   - name: projects
+  - name: allnews
+    label: News
   # - name: team
   - name: teaching
   - name: learning

@@ -8,28 +8,28 @@
   headline: "Attended <a href=\"https://womencourage.acm.org/2026/\">ACM womENcourage™ 2026</a> in Sophia Antipolis with an ACM conference scholarship, built <a href=\"https://ttgenproject.github.io/safeproof-zkp/\">SafeProof</a> with our team at the <a href=\"https://womencourage.acm.org/2026/index.php/join-the-hackathon/\">hackathon</a>, and presented a <a href=\"https://womencourage.acm.org/2026/index.php/poster-session/\">poster</a> on ZKP-based genomic data sharing"
 
 - date: September 2026
-  headline: "<a href=\"https://www.ibisc.univ-evry.fr/anais-sadoudi-et-huyen-trang-le-recoivent-le-best-presentation-award-a-la-jdse-2026-english-version-below/\">Best Presentation Award</a> at <a href=\"https://jdse2026.github.io/program/\">JDSE 2026</a> for <a href=\"https://llmthings.github.io/demo/\">LLMThings</a>, shared with Anaïs Sadoudi"
+  headline: "<a href=\"https://www.ibisc.univ-evry.fr/anais-sadoudi-et-huyen-trang-le-recoivent-le-best-presentation-award-a-la-jdse-2026-english-version-below/\">Best Presentation Award</a> at <a href=\"https://jdse2026.github.io/program/\">JDSE 2026</a> for <a href=\"https://llmthings.github.io/demo/\">LLMThings</a>, shared with Anaïs Sadoudi, featured in <a href=\"https://www.univ-evry.fr/toute-lactualite/actualites-recherche/une-etudiante-de-luniversite-evry-paris-saclay-co-laureate-de-la-meilleure-presentation-a-la-junior-conference-on-data-science-and-engineering-2026.html\">Université Évry news</a> and <a href=\"https://laclepublique.fr/essonne/articles/2026/2026-11-28-evry-llmthings/\">La Clé Publique</a>"
 
 - date: September 2026
-  headline: "Our team won the <a href=\"https://genopole.agorize.com/web/en/challenges/618/teams/2643/participation\">Shaker Genopole Challenge</a> with a 6-month project on zero-knowledge smart contracts for healthcare SLAs on the Sui blockchain"
+  headline: "Our team won the <a href=\"https://genopole.agorize.com/web/en/challenges/618/teams/2643/participation\">Shaker Genopole Challenge</a> with a 6-month project on <a href=\"https://shaker-genopole.github.io/deployment/\">zero-knowledge smart contracts</a> for healthcare SLAs on the <a href=\"https://sui.io/\">Sui</a> blockchain, hosted by <a href=\"https://www.genopole.fr/\">Genopole</a>"
 
 - date: June 2026
-  headline: "Presented a <a href=\"https://www.linkedin.com/feed/update/urn:li:activity:7490683751140679681/\">poster</a> on privacy-preserving aggregated biomedical analysis at the Paris-Saclay <a href=\"https://lnkd.in/p/eSmWN3Bw\">P3S3 Summer School</a> (Privacy, Protocols &amp; Proofs)"
+  headline: "Presented a <a href=\"https://www.linkedin.com/feed/update/urn:li:activity:7490683751140679681/\">poster</a> on privacy-preserving aggregated biomedical analysis at the Paris-Saclay <a href=\"https://www.universite-paris-saclay.fr/en/events/privacy-protocols-proofs-saclay-summer-school-p3s3\">P3S3 Summer School</a> (Privacy, Protocols &amp; Proofs)"
 
 - date: January 2026
-  headline: "<a href=\"https://www.linkedin.com/feed/update/urn:li:activity:7444397272462757888/\">Paper</a> on ZKP-based approaches for multi-party genomic data sharing at ADVANCE 2026"
+  headline: "<a href=\"https://www.linkedin.com/feed/update/urn:li:activity:7444397272462757888/\">Paper</a> on ZKP-based approaches for multi-party genomic data sharing at <a href=\"https://doi.org/10.48545/ADVANCE2026-FULLPAPERS-5_2\">ADVANCE 2026</a>"
 
 - date: December 2025
-  headline: "Started the D4Gen Hackathon research project on secure EHR collection and transmission at IBISC"
+  headline: "Started the <a href=\"https://genopole.agorize.com/en/challenges/d4gen-hackathon-2026\">D4Gen Hackathon</a> research project on secure EHR collection and transmission at <a href=\"https://www.ibisc.univ-evry.fr/\">IBISC</a>"
 
 - date: September 2025
-  headline: "Joined the COSMO team at IBISC (Université d'Évry Paris-Saclay) for my Master 2 research internship, funded by an IDEX scholarship"
+  headline: "Joined the COSMO team at <a href=\"https://www.ibisc.univ-evry.fr/\">IBISC</a>, <a href=\"https://www.univ-evry.fr/\">Université d'Évry Paris-Saclay</a>, for my Master 2 research internship, funded by an <a href=\"https://www.universite-paris-saclay.fr/admission/bourses-et-aides-financieres/bourses-de-stage-linternational-idex\">IDEX scholarship</a>"
 
 - date: September 2025
-  headline: "Presented a poster on context-aware location privacy for multimodal transportation at JDSE 2025"
+  headline: "Presented a <a href=\"https://kdradjat.github.io/jdse-2025/posters/3_Context-Aware_Location_Privacy-Preserving.pdf\">poster</a> on context-aware location privacy for multimodal transportation at <a href=\"https://kdradjat.github.io/jdse-2025/\">JDSE 2025</a>"
 
 - date: May 2025
-  headline: "Started a 3-month research internship at FEUP, Universidade do Porto, funded by <a href=\"https://www.linkedin.com/feed/update/urn:li:activity:7308916471219265536/\">Erasmus+ and IDEX Paris-Saclay</a>"
+  headline: "Started a 3-month research internship at <a href=\"https://www.up.pt/feup/en/\">FEUP, Universidade do Porto</a>, funded by <a href=\"https://www.linkedin.com/feed/update/urn:li:activity:7308916471219265536/\">Erasmus+ and IDEX Paris-Saclay</a>"
 
 - date: June 2024
-  headline: "Paper on multi-objective deep reinforcement learning for edge-cloud server selection presented at IEEE Cloud Summit 2024"
+  headline: "<a href=\"https://doi.org/10.1109/cloud-summit61220.2024.00023\">Paper</a> on multi-objective deep reinforcement learning for edge-cloud server selection presented at <a href=\"https://www.computer.org/cloud-summit-2024\">IEEE Cloud Summit 2024</a>"
