@@ -34,7 +34,7 @@ permalink: /
 </div>
 </div>
 <div class="sig-hero-text">
-<p class="sig-label">Trustworthy networked systems</p>
+<h2 class="sig-intro-title">Introduction</h2>
 <div class="sig-intro">
 <p>My research is on <strong>trustworthy networked systems</strong>: networks whose timing can be proven, and data infrastructures whose privacy can be proven.
 On the networking side, I use deterministic network calculus to certify worst-case latency in Time-Sensitive Networks.

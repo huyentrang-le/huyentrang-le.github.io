@@ -676,3 +676,10 @@ body {
 
   a { text-transform: none; font-size: inherit; letter-spacing: 0; }
 }
+
+.sig-intro-title {
+  margin: 0 0 var(--space-3);
+  font-family: var(--sig-serif);
+  font-size: 1.5rem;
+  &::after { display: none; }
+}
