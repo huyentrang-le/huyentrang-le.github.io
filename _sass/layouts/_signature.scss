@@ -165,6 +165,7 @@ body {
 
 .sig-hero {
   display: grid;
+  position: relative;
   grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
   align-items: center;
   gap: var(--space-12);
@@ -241,6 +242,35 @@ body {
 
 .sig-actions { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-4); }
 
+// Research interest keywords, kept inside the text column so they never reach the portrait
+.sig-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  list-style: none;
+  max-width: 36rem;
+  margin: 0 0 var(--space-6);
+  padding: 0;
+
+  li { max-width: none; }
+
+  a {
+    display: inline-block;
+    padding: 0.25rem 0.7rem;
+    border-radius: var(--radius-full);
+    border: 1px solid color-mix(in srgb, var(--tone, var(--accent)) 28%, transparent);
+    background: color-mix(in srgb, var(--tone, var(--accent)) 9%, var(--bg-card));
+    color: var(--tone, var(--accent));
+    font-size: 0.8125rem;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: transform var(--transition-fast), background var(--transition-fast);
+
+    &:hover { transform: translateY(-1px); background: color-mix(in srgb, var(--tone, var(--accent)) 16%, var(--bg-card)); }
+  }
+}
+
 .sig-social {
   display: flex;
   gap: var(--space-1);
@@ -249,6 +279,7 @@ body {
 
 .sig-portrait {
   position: relative;
+  z-index: 1;
   justify-self: center;
   width: min(100%, 340px);
 
