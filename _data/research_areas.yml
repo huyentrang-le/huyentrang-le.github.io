@@ -45,20 +45,13 @@
   icon: badge-check
   keywords: [Zero-knowledge proofs, Blockchain, Smart contracts, Zero-knowledge smart contracts, Selective disclosure, Decentralised storage, Health data records, Access control, Traceability, Commitments, Nullifiers, Threshold proofs]
   method: >-
-    Health data records come in many specifications: clinical electronic health records,
-    genomic sequences and variants, and biomedical measurements, each with its own size,
-    sensitivity and sharing rules. I design blockchain platforms that keep these records
-    private while letting several parties use them without a central custodian. My M2
-    internship at IBISC focused on multi-party genomic data sharing; in the Shaker
-    Genopole and D4Gen hackathons I applied the same approach to clinical EHRs on Sui,
-    with access policies and audit trails in Move smart contracts and the encrypted
-    records stored off-chain on Walrus, Sui's decentralised blob storage, referenced
-    on-chain so that every access stays traceable.
-    Zero-knowledge proofs let a party prove a statement about private data without
-    revealing the data. I compare ZKP constructions for multi-party genomic data sharing,
-    and use them for selective disclosure of health records (prove a clinical attribute,
-    hide the rest), privacy-preserving aggregated biomedical analysis, and anonymous
-    threshold reporting in SafeProof.
+    Health data records, from clinical EHRs to genomic sequences, each come with their
+    own sensitivity and sharing rules. I design blockchain platforms that let several
+    parties share them without a central custodian, from my IBISC internship on genomic
+    data to the Shaker Genopole and D4Gen hackathons: Move smart contracts on Sui handle
+    access and audit trails, and encrypted records are stored on Walrus. Zero-knowledge
+    proofs then prove facts about the data without revealing it, for selective
+    disclosure, private aggregated analysis and anonymous reporting in SafeProof.
   tech: [Sui, Move, Walrus, JavaScript]
 
 - id: tsn
