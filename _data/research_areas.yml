@@ -62,7 +62,7 @@
   tech: [Sui, Move, Walrus, JavaScript]
 
 - id: tsn
-  chips: [TSN, Deterministic Networking]
+  chips: [TSN]
   name: Time-Sensitive Networking
   tone: teal
   icon: globe
