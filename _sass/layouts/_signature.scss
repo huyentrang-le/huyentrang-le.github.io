@@ -194,6 +194,16 @@ body {
 
 .sig-hero-text .sig-label { margin-top: var(--space-2); }
 
+.sig-intro {
+  max-width: 44rem;
+  margin-bottom: var(--space-6);
+
+  p { max-width: none; margin: 0 0 var(--space-3); font-size: 1rem; line-height: 1.75; color: var(--text-secondary); }
+  strong { color: var(--text-primary); }
+}
+
+.sig-hero { align-items: start; }
+
 .sig-status {
   display: inline-flex;
   align-items: center;

@@ -34,42 +34,25 @@ permalink: /
 </div>
 </div>
 <div class="sig-hero-text">
-<p class="sig-status"><span class="sig-dot" aria-hidden="true"></span>PhD candidate, Cnam and ECE Paris, 2026–2029</p>
-<p class="sig-statement">I build networked systems whose <em class="sig-mark tone-teal">timing</em> and <em class="sig-mark tone-violet">privacy</em> can be proven.</p>
-<p class="sig-role">Provable worst-case bounds for time-sensitive networks, and zero-knowledge proofs for sharing health data without revealing it.</p>
+<p class="sig-label">Trustworthy networked systems</p>
+<div class="sig-intro">
+<p>My research is on <strong>trustworthy networked systems</strong>: networks whose timing can be proven, and data infrastructures whose privacy can be proven.
+On the networking side, I use deterministic network calculus to certify worst-case latency in Time-Sensitive Networks.
+On the data side, I build blockchain platforms with zero-knowledge proofs and decentralised storage so that health data records of different specifications, from clinical EHRs to genomic data, can be shared, audited and analysed without exposing patients.</p>
+<p>I am a PhD candidate at <a href="https://www.cnam.fr/">Cnam</a> and <a href="https://www.ece.fr/">ECE Engineering School</a> in Paris (2026–2029), in the <a href="https://www.ece.fr/en/research-focuses-and-structuring">LyRIDS</a> and <a href="https://cedric.cnam.fr/">CEDRIC</a> laboratories.
+My thesis uses deterministic <a href="https://en.wikipedia.org/wiki/Network_calculus">network calculus</a> to keep worst-case latency guarantees certified while <a href="https://1.ieee802.org/tsn/">Time-Sensitive Networks</a> are reconfigured at runtime.</p>
+<p>Before my PhD, I completed an M2 in Computer Networks at <a href="https://www.univ-evry.fr/">Université d'Évry Paris-Saclay</a> and an engineering degree in Computer Science at <a href="https://hust.edu.vn/">HUST</a>, Hanoi.
+I have worked on blockchain and zero-knowledge proofs for health and genomic data at <a href="https://www.ibisc.univ-evry.fr/">IBISC</a>, differential privacy for location data at the <a href="https://www.up.pt/feup/en/">Universidade do Porto</a> (master's internship), and deep reinforcement learning for edge-cloud systems at the <a href="https://bkcs.hust.edu.vn/">BKCS lab</a>.</p>
+</div>
 <div class="sig-actions">
 <a class="sig-btn sig-btn-solid" href="{{ '/research/' | relative_url }}">{% include icon.html name="flask" %} Research</a>
-<a class="sig-btn" href="{{ '/projects/' | relative_url }}">{% include icon.html name="code" %} Projects</a>
+<a class="sig-btn" href="{{ '/about/' | relative_url }}">{% include icon.html name="user" %} About me</a>
 <a class="sig-btn" href="{{ '/contact/' | relative_url }}">{% include icon.html name="envelope" %} Contact</a>
 </div>
 <p class="sig-label">Research interests</p>
 <ul class="sig-chips" aria-label="Research interests">
 {% for area in site.data.research_areas %}{% for label in area.chips %}<li><a class="tone-{{ area.tone | default: 'teal' }}" href="#area-{{ area.id }}" title="{{ area.name }}">{{ label }}</a></li>{% endfor %}
 {% endfor %}</ul>
-</div>
-</section>
-
-<section class="sig-section" id="about" markdown="0">
-<div class="sig-head"><div><p class="sig-label">About</p>
-<h2 class="sig-title">Two kinds of proof, one research line</h2></div>
-<a class="sig-more" href="{{ '/about/' | relative_url }}">More about me {% include icon.html name="arrow-up" class="sig-arrow" %}</a></div>
-<div class="sig-bento">
-<article class="sig-tile sig-tile-intro">
-<p>My research is on <strong>trustworthy networked systems</strong>: networks whose timing can be proven, and data infrastructures whose privacy can be proven.</p>
-<p>On the networking side, I use deterministic <a href="https://en.wikipedia.org/wiki/Network_calculus" target="_blank" rel="noopener">network calculus</a> to certify worst-case latency in <a href="https://1.ieee802.org/tsn/" target="_blank" rel="noopener">Time-Sensitive Networks</a>. On the data side, I build blockchain platforms with zero-knowledge proofs and decentralised storage, so that health data records, from clinical EHRs to genomic data, can be shared, audited and analysed without exposing patients.</p>
-</article>
-<article class="sig-tile sig-tile-now tone-teal">
-<p class="sig-tile-k">{% include icon.html name="graduation-cap" %} Now</p>
-<h3>{{ pi.phd.title }}</h3>
-<p class="sig-tile-meta">{{ pi.phd.institutions }}</p>
-<p class="sig-tile-meta">Since {{ pi.phd.start }}</p>
-</article>
-<article class="sig-tile sig-tile-path tone-amber">
-<p class="sig-tile-k">{% include icon.html name="map-pin" %} Path</p>
-<ol class="sig-path">
-{% for e in pi.educationshort %}{% assign parts = e | split: ") " %}<li><span class="sig-year">{{ parts[0] | remove: "(" }}</span><span>{{ parts[1] }}</span></li>
-{% endfor %}</ol>
-</article>
 </div>
 </section>
 
@@ -139,6 +122,17 @@ permalink: /
 {% endfor %}
 </div>
 </div>
+
+{% if site.data.research_topics %}
+<div class="section-card home-card">
+{% include card-head.html title="Research" icon="lightbulb" tone="teal" url="/research/" %}
+<ul class="home-list">
+{% for topic in site.data.research_topics limit:3 %}
+<li><a href="{{ '/research/' | relative_url }}" class="home-list-title">{{ topic.title }}</a><span class="home-list-meta">{{ topic.summary }}</span></li>
+{% endfor %}
+</ul>
+</div>
+{% endif %}
 
 {% if site.data.awards %}
 <div class="section-card home-card">
