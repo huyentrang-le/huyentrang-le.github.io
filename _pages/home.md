@@ -35,13 +35,13 @@ permalink: /
 </section>
 
 <section class="sig-section" id="about" markdown="0">
-<p class="sig-label">About</p>
-<h2 class="sig-title">Two kinds of proof, one research line</h2>
+<div class="sig-head"><div><p class="sig-label">About</p>
+<h2 class="sig-title">Two kinds of proof, one research line</h2></div>
+<a class="sig-more" href="{{ '/about/' | relative_url }}">More about me {% include icon.html name="arrow-up" class="sig-arrow" %}</a></div>
 <div class="sig-bento">
 <article class="sig-tile sig-tile-intro">
 <p>My research is on <strong>trustworthy networked systems</strong>: networks whose timing can be proven, and data infrastructures whose privacy can be proven.</p>
 <p>On the networking side, I use deterministic <a href="https://en.wikipedia.org/wiki/Network_calculus" target="_blank" rel="noopener">network calculus</a> to certify worst-case latency in <a href="https://1.ieee802.org/tsn/" target="_blank" rel="noopener">Time-Sensitive Networks</a>. On the data side, I build blockchain platforms with zero-knowledge proofs and decentralised storage, so that health data records, from clinical EHRs to genomic data, can be shared, audited and analysed without exposing patients.</p>
-<a class="sig-more" href="{{ '/about/' | relative_url }}">More about me {% include icon.html name="arrow-up" class="sig-arrow" %}</a>
 </article>
 <article class="sig-tile sig-tile-now tone-teal">
 <p class="sig-tile-k">{% include icon.html name="graduation-cap" %} Now</p>
@@ -55,23 +55,13 @@ permalink: /
 {% for e in pi.educationshort %}{% assign parts = e | split: ") " %}<li><span class="sig-year">{{ parts[0] | remove: "(" }}</span><span>{{ parts[1] }}</span></li>
 {% endfor %}</ol>
 </article>
-<article class="sig-tile sig-tile-award tone-rose">
-<p class="sig-tile-k">{% include icon.html name="trophy" %} Recognition</p>
-<ul class="sig-awards">
-{% for award in site.data.awards limit:3 %}<li>{% if award.url %}<a href="{{ award.url }}" target="_blank" rel="noopener">{{ award.name }}</a>{% else %}{{ award.name }}{% endif %}</li>
-{% endfor %}</ul>
-</article>
-{% assign ece = site.data.locations | first %}
-<article class="sig-tile sig-tile-map tone-violet">
-<p class="sig-tile-k">{% include icon.html name="building" %} Based in Paris</p>
-{% if ece.minimap %}{% include {{ ece.minimap }} lat=ece.lat lon=ece.lon %}{% endif %}
-</article>
 </div>
 </section>
 
 <section class="sig-section" id="research" markdown="0">
-<p class="sig-label">Research</p>
-<h2 class="sig-title">What I work on</h2>
+<div class="sig-head"><div><p class="sig-label">Research</p>
+<h2 class="sig-title">What I work on</h2></div>
+<a class="sig-more" href="{{ '/research/' | relative_url }}">View more {% include icon.html name="arrow-up" class="sig-arrow" %}</a></div>
 <div class="sig-areas">
 {% for area in site.data.research_areas %}
 <article class="sig-area tone-{{ area.tone | default: 'teal' }}" id="area-{{ area.id }}">
@@ -82,14 +72,15 @@ permalink: /
 </article>
 {% endfor %}
 </div>
-<a class="sig-more" href="{{ '/research/' | relative_url }}">Publications and talks {% include icon.html name="arrow-up" class="sig-arrow" %}</a>
+
 </section>
 
 {% assign featured = site.data.projects | where: "featured", true %}
 {% if featured.size > 0 %}
 <section class="sig-section" id="work" markdown="0">
-<p class="sig-label">Featured work</p>
-<h2 class="sig-title">Things I have built with my teams</h2>
+<div class="sig-head"><div><p class="sig-label">Featured work</p>
+<h2 class="sig-title">Things I have built with my teams</h2></div>
+<a class="sig-more" href="{{ '/projects/' | relative_url }}">All projects {% include icon.html name="arrow-up" class="sig-arrow" %}</a></div>
 <div class="sig-work">
 {% for project in featured %}
 {% assign cat = site.data.project_categories | where: "id", project.category | first %}
@@ -104,38 +95,83 @@ permalink: /
 </a>
 {% endfor %}
 </div>
-<a class="sig-more" href="{{ '/projects/' | relative_url }}">All projects {% include icon.html name="arrow-up" class="sig-arrow" %}</a>
 </section>
 {% endif %}
 
 {% capture selected %}{% bibliography --query @*[selected=true] --template bibcompact %}{% endcapture %}
-<section class="sig-section sig-split" markdown="0">
+<section class="sig-section" id="highlights" markdown="0">
+<div class="sig-head"><div><p class="sig-label">Highlights</p>
+<h2 class="sig-title">Papers, news and the rest</h2></div></div>
+<div class="sig-boxes">
+
 {% if selected contains "pub-compact" %}
-<div>
-<p class="sig-label">Publications</p>
-<h2 class="sig-title">Selected papers</h2>
-<div class="sig-panel pub-compact-list">
+<div class="section-card home-card sig-box-wide">
+{% include card-head.html title="Selected publications" icon="book-open" tone="blue" url="/research/#publications" %}
+<div class="pub-compact-list">
 {{ selected }}
 </div>
-<a class="sig-more" href="{{ '/research/#publications' | relative_url }}">All publications {% include icon.html name="arrow-up" class="sig-arrow" %}</a>
 </div>
 {% endif %}
-<div>
-<p class="sig-label">News</p>
-<h2 class="sig-title">Lately</h2>
-<ol class="sig-panel sig-news">
-{% for article in site.data.news limit:4 %}<li><span class="sig-year">{{ article.date }}</span><span>{{ article.headline }}</span></li>
-{% endfor %}</ol>
-<a class="sig-more" href="{{ '/allnews.html' | relative_url }}">All news {% include icon.html name="arrow-up" class="sig-arrow" %}</a>
-</div>
-</section>
 
-<section class="sig-section" markdown="0">
-<p class="sig-label">Elsewhere</p>
-<div class="sig-links">
-<a class="sig-link tone-green" href="{{ '/teaching/' | relative_url }}">{% include icon.html name="graduation-cap" %}<span><strong>Teaching</strong>Network courses</span></a>
-<a class="sig-link tone-teal" href="{{ '/learning/' | relative_url }}">{% include icon.html name="notebook" %}<span><strong>Learning materials</strong>Lab notes, courses, certificates</span></a>
-<a class="sig-link tone-amber" href="{{ '/about/' | relative_url }}">{% include icon.html name="trophy" %}<span><strong>Awards and press</strong>Recognition and interviews</span></a>
-<a class="sig-link tone-violet" href="{{ '/contact/' | relative_url }}">{% include icon.html name="map-pin" %}<span><strong>Contact</strong>ECE and Cnam, Paris</span></a>
+<div class="section-card home-card">
+{% include card-head.html title="News" icon="newspaper" tone="rose" url="/allnews.html" more="All news" %}
+<div class="news-timeline">
+{% for article in site.data.news limit:3 %}
+<div class="news-item">
+<div class="news-date">{{ article.date }}</div>
+<div class="news-headline">{{ article.headline }}</div>
+</div>
+{% endfor %}
+</div>
+</div>
+
+{% if site.data.awards %}
+<div class="section-card home-card">
+{% include card-head.html title="Awards and recognition" icon="trophy" tone="amber" url="/about/" %}
+<ul class="award-list">
+{% for award in site.data.awards limit:4 %}
+<li>{% if award.url %}<a href="{{ award.url }}" target="_blank" rel="noopener">{{ award.name }}</a>{% include link-icon.html url=award.url %}{% else %}{{ award.name }}{% endif %}</li>
+{% endfor %}
+</ul>
+</div>
+{% endif %}
+
+<div class="section-card home-card">
+{% include card-head.html title="Teaching" icon="graduation-cap" tone="green" url="/teaching/" %}
+{% if site.data.teaching and site.data.teaching.size > 0 %}
+<ul class="home-list compact">
+{% for c in site.data.teaching limit:3 %}
+<li><span class="home-list-title">{{ c.course }}</span><span class="home-list-meta">{{ c.institution }}{% if c.term %}, {{ c.term }}{% endif %}</span></li>
+{% endfor %}
+</ul>
+{% else %}
+<p class="home-card-note">Network courses coming soon.</p>
+{% endif %}
+</div>
+
+{% if site.data.learning %}
+<div class="section-card home-card">
+{% include card-head.html title="Learning materials" icon="notebook" tone="teal" url="/learning/" %}
+<ul class="home-list compact">
+{% for cat in site.data.learning %}
+{% assign n = 0 %}{% for g in cat.groups %}{% assign n = n | plus: g.items.size %}{% endfor %}
+<li class="tone-{{ cat.tone }}"><a href="{{ '/learning/#' | append: cat.id | relative_url }}" class="home-list-title">{% include icon.html name=cat.icon class="home-list-icon" %}{{ cat.title }}</a><span class="home-list-meta">{{ n }} items in {{ cat.groups.size }} group{% if cat.groups.size != 1 %}s{% endif %}</span></li>
+{% endfor %}
+</ul>
+</div>
+{% endif %}
+
+{% if site.data.locations %}
+<div class="section-card home-card sig-box-wide">
+{% include card-head.html title="Contact" icon="map-pin" tone="violet" url="/contact/" more="Maps" %}
+<ul class="home-list compact sig-contact">
+{% if site.email %}<li class="sig-contact-mail"><a href="mailto:{{ site.email }}" class="home-list-title">{{ site.email }}</a></li>{% endif %}
+{% for loc in site.data.locations %}
+<li><span class="home-list-title">{{ loc.lab | default: loc.name }}</span><span class="home-list-meta">{{ loc.address | remove: ", France" }}</span>{% if loc.minimap %}{% include {{ loc.minimap }} lat=loc.lat lon=loc.lon %}{% endif %}</li>
+{% endfor %}
+</ul>
+</div>
+{% endif %}
+
 </div>
 </section>

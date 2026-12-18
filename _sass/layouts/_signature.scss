@@ -556,6 +556,38 @@ body {
   &:hover { color: var(--text-secondary); border-color: color-mix(in srgb, var(--tone) 40%, transparent); }
 }
 
+// ----- Section header: label and title on the left, View more on the right -----
+.sig-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+
+  .sig-title { margin-bottom: 0; }
+  .sig-more { margin-top: 0; white-space: nowrap; padding-bottom: 0.4rem; }
+}
+
+// ----- Highlights: the old home boxes in a grid -----
+.sig-boxes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+  align-items: start;
+
+  .section-card { margin: 0; padding: var(--space-6); height: 100%; }
+  .sig-box-wide { grid-column: span 2; }
+  .sig-box-wide:last-child { grid-column: 1 / -1; }
+}
+
+.sig-contact {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4) var(--space-6);
+
+  .sig-contact-mail { grid-column: 1 / -1; }
+}
+
 // ----- Tablets and phones -----
 @media (max-width: 900px) {
   .sig-hero { grid-template-columns: 1fr; gap: var(--space-10); padding-top: var(--space-10); }
@@ -567,6 +599,8 @@ body {
   .sig-tile-now, .sig-tile-path { grid-column: span 1; }
   .sig-tile-award, .sig-tile-map { grid-column: 1 / -1; }
   .sig-split { grid-template-columns: 1fr; }
+  .sig-boxes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sig-boxes .sig-box-wide { grid-column: 1 / -1; }
   .sig-areas { grid-template-columns: 1fr; }
 }
 
@@ -581,7 +615,10 @@ body {
   .sig-tile { padding: var(--space-4); }
   .sig-section { padding: var(--space-8) 0; }
   .sig-page-head { padding: var(--space-8) 0 var(--space-4); }
-  .sig-areas, .sig-work, .sig-links { grid-template-columns: 1fr; }
+  .sig-areas, .sig-work, .sig-links, .sig-boxes, .sig-contact { grid-template-columns: 1fr; }
+  .sig-boxes .section-card { padding: var(--space-4); }
+  .sig-head { flex-direction: column; align-items: flex-start; gap: var(--space-2); }
+  .sig-head .sig-more { padding-bottom: 0; }
   .sig-panel { padding: var(--space-3) var(--space-4); }
 }
 
