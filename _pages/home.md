@@ -139,9 +139,11 @@ I have worked on blockchain and zero-knowledge proofs for health and genomic dat
 
 <section class="sig-section" id="teaching" markdown="0">
 <div class="sig-head"><div><p class="sig-label">Courses</p>
-<h2 class="sig-title">Teaching</h2></div>
-<a class="sig-more" href="{{ '/teaching/' | relative_url }}">View more {% include icon.html name="arrow-up" class="sig-arrow" %}</a></div>
+<h2 class="sig-title">Teaching and learning materials</h2></div></div>
+<div class="sig-pair">
 <div class="section-card home-card sig-panel">
+<div class="card-head"><h3 class="sec-title"><span class="icon-badge tone-green">{% include icon.html name="graduation-cap" %}</span>Teaching</h3><a class="view-more" href="{{ '/teaching/' | relative_url }}">View more &rarr;</a></div>
+
 {% if site.data.teaching and site.data.teaching.size > 0 %}
 <ul class="home-list compact">
 {% for c in site.data.teaching limit:3 %}
@@ -151,20 +153,20 @@ I have worked on blockchain and zero-knowledge proofs for health and genomic dat
 {% else %}
 <p class="home-card-note">Network courses coming soon.</p>
 {% endif %}</div>
-</section>
 {% if site.data.learning %}
-<section class="sig-section" id="learning" markdown="0">
-<div class="sig-head"><div><p class="sig-label">Resources</p>
-<h2 class="sig-title">Learning materials</h2></div>
-<a class="sig-more" href="{{ '/learning/' | relative_url }}">View more {% include icon.html name="arrow-up" class="sig-arrow" %}</a></div>
 <div class="section-card home-card sig-panel">
+<div class="card-head"><h3 class="sec-title"><span class="icon-badge tone-teal">{% include icon.html name="notebook" %}</span>Learning materials</h3><a class="view-more" href="{{ '/learning/' | relative_url }}">View more &rarr;</a></div>
+
 <ul class="home-list compact">
 {% for cat in site.data.learning %}
 {% assign n = 0 %}{% for g in cat.groups %}{% assign n = n | plus: g.items.size %}{% endfor %}
 <li class="tone-{{ cat.tone }}"><a href="{{ '/learning/#' | append: cat.id | relative_url }}" class="home-list-title">{% include icon.html name=cat.icon class="home-list-icon" %}{{ cat.title }}</a><span class="home-list-meta">{{ n }} items in {{ cat.groups.size }} group{% if cat.groups.size != 1 %}s{% endif %}</span></li>
 {% endfor %}
 </ul></div>
-</section>{% endif %}
+{% endif %}
+</div>
+</section>
+
 
 {% if site.data.locations %}
 <section class="sig-section" id="contact" markdown="0">
