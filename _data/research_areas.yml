@@ -20,6 +20,20 @@
     SDN hospital network (LLMThings, HOPPERS).
   tech: [Python, TensorFlow, OpenAI Gym, NumPy, CrewAI, LangChain, LangGraph]
 
+- id: tsn
+  chips: [TSN]
+  name: Time-Sensitive Networking
+  tone: teal
+  icon: globe
+  keywords: [Deterministic networking, Traffic shaping, Credit-based shaper, Time-aware shaper, Stream admission, Runtime reconfiguration, Industrial networks]
+  method: >-
+    I model TSN switches and their shapers (credit-based, time-aware, asynchronous) as
+    service curves, then study how stream admission, rerouting and schedule updates
+    change the worst-case delay of every flow. The goal is a reconfiguration procedure
+    that is certified before it is applied, so latency guarantees hold during and after
+    the change.
+  tech: [Python, Java, NetworkCalculus.org DNC]
+
 - id: dp
   chips: [Differential Privacy, Location Privacy]
   name: Differential Privacy for Location Data
@@ -53,20 +67,6 @@
     proofs then prove facts about the data without revealing it, for selective
     disclosure, private aggregated analysis and anonymous reporting in SafeProof.
   tech: [Sui, Move, Walrus, JavaScript]
-
-- id: tsn
-  chips: [TSN]
-  name: Time-Sensitive Networking
-  tone: teal
-  icon: globe
-  keywords: [Deterministic networking, Traffic shaping, Credit-based shaper, Time-aware shaper, Stream admission, Runtime reconfiguration, Industrial networks]
-  method: >-
-    I model TSN switches and their shapers (credit-based, time-aware, asynchronous) as
-    service curves, then study how stream admission, rerouting and schedule updates
-    change the worst-case delay of every flow. The goal is a reconfiguration procedure
-    that is certified before it is applied, so latency guarantees hold during and after
-    the change.
-  tech: [Python, Java, NetworkCalculus.org DNC]
 
 - id: nc
   chips: [Network Calculus]

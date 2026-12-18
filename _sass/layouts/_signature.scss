@@ -480,20 +480,21 @@ body {
   color: var(--text-secondary);
 }
 
-// Keywords flow as one line of text separated by dots, so no ragged gaps
+// Keyword pills stretch to fill each line, so rows end flush with no ragged gaps
 .sig-kw {
-  display: block;
-  font-size: 0.8125rem;
-  font-weight: 600;
-  line-height: 1.6;
-  color: var(--tone);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
 
-  span { display: inline; }
-  span + span::before {
-    content: "·";
-    margin: 0 0.4rem;
-    color: var(--text-muted);
-    font-weight: 400;
+  span {
+    flex: 1 1 auto;
+    text-align: center;
+    font-size: 0.6875rem;
+    font-weight: 600;
+    padding: 0.15rem 0.5rem;
+    border-radius: var(--radius-full);
+    color: var(--tone);
+    background: color-mix(in srgb, var(--tone) 11%, transparent);
   }
 }
 
