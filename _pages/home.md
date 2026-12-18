@@ -74,14 +74,15 @@ permalink: /
 <h2 class="sig-title">What I work on</h2>
 <div class="sig-areas">
 {% for area in site.data.research_areas %}
-<a class="sig-area tone-{{ area.tone | default: 'teal' }}" id="area-{{ area.id }}" href="{{ '/research/' | relative_url }}">
-<span class="icon-badge tone-{{ area.tone | default: 'teal' }}">{% include icon.html name=area.icon %}</span>
-<h3>{{ area.name }}</h3>
-{% if area.keywords %}<span class="sig-kw">{% for k in area.keywords limit:3 %}<span>{{ k }}</span>{% endfor %}</span>{% endif %}
-{% if area.tech %}<span class="sig-tech">{{ area.tech | join: ", " }}</span>{% endif %}
-</a>
+<article class="sig-area tone-{{ area.tone | default: 'teal' }}" id="area-{{ area.id }}">
+<div class="sig-area-head"><span class="icon-badge tone-{{ area.tone | default: 'teal' }}">{% include icon.html name=area.icon %}</span><h3>{{ area.name }}</h3></div>
+{% if area.keywords %}<span class="sig-kw">{% for k in area.keywords %}<span>{{ k }}</span>{% endfor %}</span>{% endif %}
+<p class="sig-area-text">{{ area.method }}</p>
+{% if area.tech %}<p class="sig-tech"><strong>Technologies</strong> {{ area.tech | join: ", " }}</p>{% endif %}
+</article>
 {% endfor %}
 </div>
+<a class="sig-more" href="{{ '/research/' | relative_url }}">Publications and talks {% include icon.html name="arrow-up" class="sig-arrow" %}</a>
 </section>
 
 {% assign featured = site.data.projects | where: "featured", true %}

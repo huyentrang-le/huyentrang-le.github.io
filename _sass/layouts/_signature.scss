@@ -391,7 +391,7 @@ body {
 // Research areas
 .sig-areas {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--space-4);
 }
 
@@ -408,19 +408,27 @@ body {
   transition: transform var(--transition-slow), border-color var(--transition-base), box-shadow var(--transition-slow);
 
   &:hover {
-    color: var(--text-primary);
-    transform: translateY(-3px);
     border-color: color-mix(in srgb, var(--tone) 40%, transparent);
     box-shadow: 0 12px 30px -16px color-mix(in srgb, var(--tone) 50%, transparent);
   }
 
   h3 {
     font-family: var(--sig-serif);
-    font-size: 1.1rem;
+    font-size: 1.15rem;
     line-height: 1.3;
-    margin: var(--space-2) 0 0;
+    margin: 0;
     &::after { display: none; }
   }
+}
+
+.sig-area-head { display: flex; align-items: center; gap: var(--space-3); }
+
+.sig-area-text {
+  max-width: none;
+  margin: var(--space-1) 0 0;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
 }
 
 .sig-kw {
@@ -438,7 +446,17 @@ body {
   }
 }
 
-.sig-tech { margin-top: auto; font-family: var(--sig-mono); font-size: 0.6875rem; color: var(--text-muted); }
+.sig-tech {
+  max-width: none;
+  margin: auto 0 0;
+  padding-top: var(--space-2);
+  border-top: 1px solid var(--sig-tile-border);
+  font-family: var(--sig-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+
+  strong { font-family: var(--font-body, inherit); color: var(--tone); margin-right: 0.35rem; }
+}
 
 // Featured work
 .sig-work {
@@ -549,6 +567,7 @@ body {
   .sig-tile-now, .sig-tile-path { grid-column: span 1; }
   .sig-tile-award, .sig-tile-map { grid-column: 1 / -1; }
   .sig-split { grid-template-columns: 1fr; }
+  .sig-areas { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 575.98px) {
