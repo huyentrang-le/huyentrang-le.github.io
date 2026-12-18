@@ -126,10 +126,18 @@ I have worked on blockchain and zero-knowledge proofs for health and genomic dat
 <div class="card-head"><h3 class="sec-title"><span class="icon-badge tone-amber">{% include icon.html name="trophy" %}</span>Awards and recognition</h3><a class="view-more" href="{{ '/about/' | relative_url }}">View more &rarr;</a></div>
 
 <ul class="award-list">
-{% for award in site.data.awards limit:4 %}
-<li>{% if award.url %}<a href="{{ award.url }}" target="_blank" rel="noopener">{{ award.name }}</a>{% include link-icon.html url=award.url %}{% else %}{{ award.name }}{% endif %}</li>
+{% for award in site.data.awards limit:5 %}
+<li>{% if award.url %}<a href="{{ award.url }}" target="_blank" rel="noopener">{{ award.name }}</a>{% include link-icon.html url=award.url %}{% else %}{{ award.name }}{% endif %}{% if award.certificate %} <a href="{{ award.certificate }}" target="_blank" rel="noopener" title="Certificate" aria-label="Certificate">{% include link-icon.html url=award.certificate %}</a>{% endif %}</li>
 {% endfor %}
-</ul></div>
+</ul>
+{% if site.data.press %}
+<p class="sig-sub">In the press</p>
+<ul class="award-list sig-press">
+{% for item in site.data.press limit:3 %}
+<li><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.name }}</a>{% include link-icon.html url=item.url %}</li>
+{% endfor %}
+</ul>
+{% endif %}</div>
 {% endif %}
 </div>
 </section>
